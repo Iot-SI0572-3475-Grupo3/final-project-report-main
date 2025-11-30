@@ -6757,20 +6757,20 @@ En resumen, Milagros, una estudiante de Ingeniería Industrial de la UPC San Isi
 
 **Entrevista 02 (Conductores Universitarios)**
 
-Nombres:   
-Apellidos:   
-Edad: 
-Sexo:   
-Carrera:   
-Universidad:   
-Lugar de residencia:   
-Duración de la entrevista: 07:36 – 12:31
+**Nombres:** Josef
+**Apellidos:** Martínez
+**Edad:** 24
+**Sexo:** Masculino
+**Carrera:** Ingeniería de Sistemas
+**Universidad:** UPC – Campus San Miguel
+**Lugar de residencia:** San Miguel
+**Duración de la entrevista:** 07:36 – 12:31
 
 <div style="text-align: center;">
   <img src="https://i.imgur.com/tSpNkzS.png" width="100%" />
 </div><br>
 
-En resumen,
+En resumen, Josef, estudiante de Ingeniería de Sistemas de la UPC San Miguel y residente en San Miguel, evaluó SmartParking y comentó que la landing page es clara, profesional y transmite confianza, aunque le gustaría ver más testimonios, información sobre costos y ejemplos del proceso de reserva. En la aplicación web destacó la claridad del dashboard para visualizar reservas, historial y penalizaciones, la facilidad para crear y modificar reservas, y la utilidad de las métricas y reportes para conocer sus patrones de uso. Sugirió mejorar los detalles de las penalizaciones, facilitar la ubicación de la opción de cancelación, e implementar un mapa en tiempo real de espacios disponibles y recordatorios automáticos antes de que expire la reserva. En general, consideró que la plataforma es muy útil y puede mejorar significativamente la experiencia de estacionamiento en el campus.
 
 **Entrevista 03 (Conductores Universitarios)**
 
