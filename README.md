@@ -6740,20 +6740,20 @@ URL de video:
 
 **Entrevista 01 (Conductores Universitarios)**
 
-Nombres:   
-Apellidos:   
-Edad: 
-Sexo:   
-Carrera:   
-Universidad:   
-Lugar de residencia:   
-Duración de la entrevista: 00:00 – XX:XX
+Nombres: Milagros
+Apellidos: Tongo
+Edad: 22
+Sexo: Femenino
+Carrera: Ingeniería Industrial
+Universidad: UPC – Campus San Isidro
+Lugar de residencia: San Borja
+Duración de la entrevista: 00:00 – 07:36
 
 <div style="text-align: center;">
-  <img src="" width="100%" />
+  <img src="https://i.imgur.com/TYHtUmI.png" width="100%" />
 </div><br>
 
-En resumen,
+En resumen, Milagros, una estudiante de Ingeniería Industrial de la UPC San Isidro y residente en San Borja, evaluó SmartParking y comentó que la landing page es clara, moderna y confiable, aunque le gustaría ver información sobre costos y la integración con el carné universitario. En la aplicación web destacó la facilidad del proceso de reserva, la utilidad del contador de 30 minutos, la tranquilidad de no tener límite de tiempo al estacionar y el valor del historial, sugiriendo añadir estadísticas. Consideró justo el sistema de penalizaciones. Para la experiencia móvil, señaló que preferiría usar la app desde el celular y que las notificaciones push, especialmente las de tiempo restante, serían esenciales. También recomendó integrar un mapa del campus para ubicar los espacios.
 
 **Entrevista 02 (Conductores Universitarios)**
 
@@ -6764,10 +6764,10 @@ Sexo:
 Carrera:   
 Universidad:   
 Lugar de residencia:   
-Duración de la entrevista: XX:XX – XX:XX
+Duración de la entrevista: 07:36 – 12:31
 
 <div style="text-align: center;">
-  <img src="" width="100%" />
+  <img src="https://i.imgur.com/tSpNkzS.png" width="100%" />
 </div><br>
 
 En resumen,
@@ -6781,10 +6781,10 @@ Sexo:
 Carrera:   
 Universidad:   
 Lugar de residencia:   
-Duración de la entrevista: XX:XX – XX:XX
+Duración de la entrevista: 12:31 – 21:11
 
 <div style="text-align: center;">
-  <img src="" width="100%" />
+  <img src="https://i.imgur.com/deer3mx.png" width="100%" />
 </div><br>
 
 En resumen,
@@ -6797,7 +6797,7 @@ Edad: 60
 Sexo: Femenino  
 Ocupación: Administradora de Servicios Generales – Gestión de Estacionamientos  
 Lugar donde vive: San Miguel, Lima  
-Duración de la entrevista: XX:XX – XX:XX
+Duración de la entrevista: 21:11 – 27:49
 
 <div style="text-align: center;">
   <img src="https://i.imgur.com/x3iN0FY.png" width="100%" />
@@ -6808,19 +6808,18 @@ En cuanto a la aplicación móvil, resaltó que la experiencia es práctica y ú
 
 **Entrevista 02 (Administradores)**
 
-Nombres:   
-Apellidos:   
-Edad: 
-Sexo:   
-Ocupación:  
-Lugar donde vive:   
-Duración de la entrevista: XX:XX – XX:XX
+Nombres: Daniel Alonso	
+Apellidos: Zapata Trelles
+Edad: 35
+Sexo: Masculino
+Ocupación: Administrador de estacionamiento
+Duración de la entrevista: 27:49 – 38:19
 
 <div style="text-align: center;">
-  <img src="" width="100%" />
+  <img src="https://i.imgur.com/oQCXzAq.png" width="100%" />
 </div><br>
 
-En resumen,
+Este análisis documenta la validación de SmartParking por parte de un usuario operativo del campus, quien evaluó la landing page, aplicación web y app móvil. El entrevistado consideró que la landing page comunicó efectivamente el concepto del sistema IoT y sus beneficios operativos, aunque solicitó más casos de uso reales y testimonios para reforzar la propuesta de valor. La aplicación web recibió evaluación muy positiva: el dashboard administrativo permitió visualizar el estado de espacios de forma clara mediante tarjetas informativas, gestionar usuarios eficientemente, y acceder a información en tiempo real de los sensores, aunque se identificó como área de mejora la falta de un historial de comportamiento visible directamente en la tabla de usuarios. La app móvil demostró ser práctica para monitoreo en campo durante rondas de seguridad, con alertas claras y notificaciones en tiempo real que mejoraron significativamente la capacidad de respuesta ante incidencias; sin embargo, se reportaron problemas ocasionales de sincronización en zonas con señal débil, sugiriendo la necesidad de implementar un modo offline. En general, el usuario validó SmartParking como una herramienta completa que centraliza información crítica y facilitaría sustancialmente las tareas diarias de supervisión y control del estacionamiento universitario.
 
 **Entrevista 03 (Administradores)**
 
@@ -6830,7 +6829,7 @@ Edad:
 Sexo:   
 Ocupación:  
 Lugar donde vive:   
-Duración de la entrevista: XX:XX – XX:XX
+Duración de la entrevista: 38:19 – XX:XX
 
 <div style="text-align: center;">
   <img src="" width="100%" />
