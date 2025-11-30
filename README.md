@@ -6667,10 +6667,10 @@ La suite de testing implementada proporciona una cobertura sólida de los contro
 6. **Mantenibilidad**: Los tests están bien estructurados con `@DisplayName` descriptivos para facilitar su comprensión
 
 **Resumen de Ejecución:**
-- ✅ 25 tests ejecutados exitosamente
-- ✅ 0 fallos, 0 errores
-- ✅ Tiempo de ejecución: ~7 segundos
-- ✅ BUILD SUCCESS
+- 25 tests ejecutados exitosamente
+- 0 fallos, 0 errores
+- Tiempo de ejecución: ~7 segundos
+- BUILD SUCCESS
 
 Esta suite de testing forma parte integral del proceso de CI/CD y garantiza la calidad del código antes de su despliegue en producción.
 
@@ -6978,6 +6978,10 @@ En esta última entrega, el equipo se enfoco en el desarrollo y últimos toques 
 **Backend:**
 
 <img src="https://i.imgur.com/aCzSkxP.png" width="75%" />
+
+**Edge-Gateway**
+
+<img src="https://i.imgur.com/ny334H9.png" width="75%" />
 
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
