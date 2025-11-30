@@ -6856,14 +6856,14 @@ La adopción de GitFlow, Conventional Commits y Semantic Versioning, junto con l
 - **Impacto institucional y experiencia de usuario mejorada:**  
 SmartParking contribuye directamente a una gestión moderna y sostenible del campus UPC, ofreciendo una experiencia de usuario intuitiva, coherente y eficiente tanto para conductores como para administradores, fortaleciendo el proceso de digitalización de los servicios universitarios.
 
-- **Consolidación del ecosistema IoT–Cloud:**  
-Durante este sprint se logró establecer una comunicación estable y efectiva entre los dispositivos IoT (ESP32, sensores ultrasónicos y LEDs RGB) y los servicios en la nube mediante la plataforma ThingSpeak, garantizando la transmisión de datos en tiempo real sobre disponibilidad y ocupación de los espacios de estacionamiento.
+- **Consolidación del ecosistema IoT–Edge:**  
+Durante este sprint se logró establecer una comunicación estable y efectiva entre los dispositivos IoT (ESP32, sensores ultrasónicos y LEDs RGB) y los servicios en la capa edge, garantizando la transmisión de datos en tiempo real sobre disponibilidad y ocupación de los espacios de estacionamiento.
 
 - **Prototipo operativo end-to-end completamente funcional:**  
 Se finalizó la lógica de detección, visualización y reporte de estado de los estacionamientos, incluyendo medición de distancias, actualización visual mediante LEDs, despliegue de información en pantallas OLED y envío de métricas a la nube, validando un flujo completo y estable desde el dispositivo físico hasta la plataforma web.
 
 - **Validación de la arquitectura definida:**  
-Este sprint permitió verificar que la arquitectura estructurada (IoT → Cloud → Backend → Frontend) responde adecuadamente a los requerimientos funcionales del sistema, sentando las bases para futuras escalas del proyecto y la incorporación de nuevas funcionalidades.
+Este sprint permitió verificar que la arquitectura estructurada (IoT → Edge → Backend → Frontend) responde adecuadamente a los requerimientos funcionales del sistema, sentando las bases para futuras escalas del proyecto y la incorporación de nuevas funcionalidades.
 
 - **Mejoras significativas en la gestión administrativa:**  
 La centralización de la información proveniente de los dispositivos en la nube habilita la implementación de futuros dashboards, indicadores de rendimiento y sistemas de alerta, optimizando la toma de decisiones operativas y el control sobre el uso del estacionamiento.
