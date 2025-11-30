@@ -6441,6 +6441,7 @@ Durante la ejecución se validó:
 **Evidencia:**
 
 <img src="https://i.imgur.com/9sCK7qF.png" width="75%" />
+<img src="https://i.imgur.com/cAn6HPp.png" wisth="75%" />
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -6622,9 +6623,7 @@ https://smartparking-backend-production-5f3c.up.railway.app/swagger-ui.html
 
 **Proveedor:** Neon (PostgreSQL Serverless)
 
-**Link del proveedor:** https://neon.com/  
-
-**Repositorio:** No aplica  
+**Link del proveedor:** https://neon.com/ 
 
 **Integración Continua:** Administración por plataforma  
 
@@ -6667,6 +6666,7 @@ https://smartparking-backend-production-5f3c.up.railway.app/swagger-ui.html
 - Se simulan luces LED según el estado del espacio.
 
 <img src="https://i.imgur.com/9sCK7qF.png" width="75%" />
+<img src="https://i.imgur.com/cAn6HPp.png" wisth="75%" />
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
