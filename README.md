@@ -7562,6 +7562,16 @@ Este sprint permitió verificar que la arquitectura estructurada (IoT → Edge �
 - **Mejoras significativas en la gestión administrativa:**  
 La centralización de la información proveniente de los dispositivos en la nube habilita la implementación de futuros dashboards, indicadores de rendimiento y sistemas de alerta, optimizando la toma de decisiones operativas y el control sobre el uso del estacionamiento.
 
+**Video About-The-Team:** 
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/gZxdqL0.png" width="75%" />
+  <p>Link de video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202211168_upc_edu_pe/IQAJBciOt3xjSp3LREWiabDgAVuaMsZZpJ0DH_oaj3eD-jQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vgZiZe</p>
+</div><br>
+
+
+
+
 # Bibliografía
 
 # Anexos
