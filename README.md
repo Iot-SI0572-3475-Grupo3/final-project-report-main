@@ -6757,14 +6757,21 @@ En resumen, Milagros, una estudiante de Ingeniería Industrial de la UPC San Isi
 
 **Entrevista 02 (Conductores Universitarios)**
 
-**Nombres:** Josef
-**Apellidos:** Martínez
-**Edad:** 24
-**Sexo:** Masculino
-**Carrera:** Ingeniería de Sistemas
-**Universidad:** UPC – Campus San Miguel
-**Lugar de residencia:** San Miguel
-**Duración de la entrevista:** 07:36 – 12:31
+Nombres: Josef
+
+Apellidos: Martínez
+
+Edad: 24
+
+Sexo: Masculino
+
+Carrera: Ingeniería de Sistemas
+
+Universidad: UPC – Campus San Miguel
+
+Lugar de residencia: San Miguel
+
+Duración de la entrevista: 07:36 – 12:31
 
 <div style="text-align: center;">
   <img src="https://i.imgur.com/tSpNkzS.png" width="100%" />
@@ -6774,29 +6781,38 @@ En resumen, Josef, estudiante de Ingeniería de Sistemas de la UPC San Miguel y 
 
 **Entrevista 03 (Conductores Universitarios)**
 
-Nombres:   
-Apellidos:   
-Edad: 
-Sexo:   
-Carrera:   
-Universidad:   
-Lugar de residencia:   
+Nombres: Rosmel
+
+Apellidos: Gomez Benancio
+
+Edad: 21 Sexo: Masculino
+
+Ocupación: Estudiante
+
+Lugar donde vive: Lima
+
 Duración de la entrevista: 12:31 – 21:11
 
 <div style="text-align: center;">
   <img src="https://i.imgur.com/deer3mx.png" width="100%" />
 </div><br>
 
-En resumen,
+En este análisis se valida la interacción del usuario universitario con la landing page y la aplicación web SmartParking. El entrevistado apreció el diseño  de la landing page compacto e informativo. El entrevistado consideró también que  la información proporcionada en la landing page transmitía el profesionalismo y el concepto de la solución que SmartParking proporcionaba haciendo uso de automatizaciones con sensores IoT para las reservas de espacios de estacionamiento. En el apartado de la aplicación web el entrevistado dejo en evidencia su contento con la aplicación, desde el registro y el logueo del usuario siendo lo más importante la visualización de la creación de reservas. También otras funciones importantes como la gestión del perfil del usuario y la cancelación de reservas.
 
 **Entrevista 01 (Administradores)**
 
 Nombres: Maricarmen  
+
 Apellidos: Tejada  
+
 Edad: 60  
+
 Sexo: Femenino  
+
 Ocupación: Administradora de Servicios Generales – Gestión de Estacionamientos  
+
 Lugar donde vive: San Miguel, Lima  
+
 Duración de la entrevista: 21:11 – 27:49
 
 <div style="text-align: center;">
@@ -6809,10 +6825,15 @@ En cuanto a la aplicación móvil, resaltó que la experiencia es práctica y ú
 **Entrevista 02 (Administradores)**
 
 Nombres: Daniel Alonso	
+
 Apellidos: Zapata Trelles
+
 Edad: 35
+
 Sexo: Masculino
+
 Ocupación: Administrador de estacionamiento
+
 Duración de la entrevista: 27:49 – 38:19
 
 <div style="text-align: center;">
@@ -6823,19 +6844,23 @@ Este análisis documenta la validación de SmartParking por parte de un usuario 
 
 **Entrevista 03 (Administradores)**
 
-Nombres:   
-Apellidos:   
-Edad: 
-Sexo:   
-Ocupación:  
-Lugar donde vive:   
-Duración de la entrevista: 38:19 – XX:XX
+Nombres: Alexander
+
+Apellidos: Peralta
+
+Edad: 25 Sexo: Masculino
+
+Ocupación: Administrador de estacionamiento
+
+Lugar donde vive: Lima
+
+Duración de la entrevista: 38:19 – 44:46
 
 <div style="text-align: center;">
-  <img src="" width="100%" />
+  <img src="https://i.imgur.com/rHZGVNf.png" width="100%" />
 </div><br>
 
-En resumen,
+La entrevista con el administrador de estacionamiento inicio con la presentación de la landing page, que el entrevistado aprecio su diseño breve pero preciso sobre de que trataba la solución que SmartParking ofrecia ya sea con el uso de IoT para administrar los espacios de estacionamiento. Pasando al apartado web, la aplicación fue del agrado tanto visual como interactivo por el usuario destacando lo intuitivo de su uso y la presencia de funcionalidades útiles para los administradores tanto la gestión de los usuarios como la gestión de espacios de estacionamiento.
 
 ### 6.3.3. Evaluaciones según heurísticas.
 
