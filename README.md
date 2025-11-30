@@ -7521,6 +7521,21 @@ Implementar mapa interactivo móvil optimizado que incluya:
 
 ## 6.4. Video About-the-Product.
 
+A continuación, se presenta el video About-the-Product de SmartParking UPC, donde se exhibe de forma clara y visual el funcionamiento integral del sistema de gestión inteligente de estacionamientos universitarios. El video destaca el propósito fundamental de la solución: optimizar y automatizar la administración de espacios de estacionamiento dentro del campus mediante tecnología IoT, garantizando una experiencia eficiente tanto para los conductores universitarios como para el personal administrativo.
+La demostración visual resalta funcionalidades clave como:
+
+- Sistema de reservas anticipadas con detección automática, permitiendo a estudiantes, docentes y personal administrativo asegurar un espacio con hasta 24 horas de anticipación y confirmación automática de llegada mediante sensores ultrasónicos HC-SR04 integrados con dispositivos ESP32.
+- Gestión automática de tiempos y penalizaciones, con cronometraje sin límites de duración, detección de ausencias y aplicación progresiva de sanciones tras 3 ausencias registradas en 30 días, asegurando un uso justo del sistema.
+- Panel administrativo centralizado, proporcionando a los gestores del estacionamiento acceso a métricas de ocupación, reportes de uso histórico, gestión de usuarios, configuración de parámetros operativos y supervisión del estado de los dispositivos IoT.
+- Aplicación móvil multiplataforma, desarrollada en Flutter, que permite a los usuarios gestionar sus reservas, consultar historial, recibir notificaciones en tiempo real y visualizar el estado del estacionamiento desde cualquier dispositivo Android o iOS.
+
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/MGU49ky.png" width="75%" />
+  <p>Link de video: https://youtu.be/NcRIN-LTiq8</p>
+</div><br>
+
+
 # Conclusiones
 
 - **Integración tecnológica completa del sistema:**  
