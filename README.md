@@ -14,20 +14,42 @@
     <strong>Product: SmartParking</strong><br>
 </p>
 
-## Integrantes del Equipo:
-
 <div align="center">
-
-|   Código   |          Apellidos y Nombres         |
-| :--------: | :----------------------------------: |
-| u202212023 |     Salgado Luna, Fernando Brian     |
-| U20211F978 |      Ruiz Blas, Luciano Stefano      |
-| u202211168 | Linares Tejada, Leonardo Félix Jesús |
-| u201910317 |  Chávez Rojas, Carlos Raúl Guillermo |
-| u202114936 |     Aquije Quiroga, Luis Enrique     |
-
-
+<strong>Integrantes del Equipo:</strong>
+  <table>
+    <thead>
+      <tr>
+        <th>Código</th>
+        <th>Apellidos y Nombres</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>u202212023</td>
+        <td>Salgado Luna, Fernando Brian</td>
+      </tr>
+      <tr>
+        <td>U20211F978</td>
+        <td>Ruiz Blas, Luciano Stefano</td>
+      </tr>
+      <tr>
+        <td>u202211168</td>
+        <td>Linares Tejada, Leonardo Félix Jesús</td>
+      </tr>
+      <tr>
+        <td>u201910317</td>
+        <td>Chávez Rojas, Carlos Raúl Guillermo</td>
+      </tr>
+      <tr>
+        <td>u202114936</td>
+        <td>Aquije Quiroga, Luis Enrique</td>
+      </tr>    
+    </tbody>
+  </table>
 </div>
+
+
+
 
 <p align="center">
     <strong>Noviembre, 2025</strong>
@@ -7568,8 +7590,6 @@ La centralización de la información proveniente de los dispositivos en la nube
   <img src="https://i.imgur.com/gZxdqL0.png" width="75%" />
   <p>Link de video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202211168_upc_edu_pe/IQAJBciOt3xjSp3LREWiabDgAVuaMsZZpJ0DH_oaj3eD-jQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vgZiZe</p>
 </div><br>
-
-
 
 
 # Bibliografía
