@@ -7594,4 +7594,20 @@ La centralización de la información proveniente de los dispositivos en la nube
 
 # Bibliografía
 
+Arquitectura DDD(Domain Driven Design). (s/f). Sergio Tapia.
+https://sergiotapia.net/arquitectura-ddddomain-driven-design/ 
+
+Javier, V. M. C. (s/f). DDD y arquitectura Onion, todo lo que necesitas saber. Paradigmadigital.com. https://www.paradigmadigital.com/techbiz/domain-driven-design-y-arquitectura-onion/ 
+
+Arquitectura DDD(Domain Driven Design). (s/f). Sergio Tapia.
+https://sergiotapia.net/arquitectura-ddddomain-driven-design 
+
+
 # Anexos
+
+| **Contenido** |  |
+|-------|--------------|
+| **Video de exposicion TB1**| https://upcedupe-my.sharepoint.com/:v:/g/personal/u201910317_upc_edu_pe/IQB-mNylSlsSTIlbiBGcN4hoAVwVZhW6qWh0UbTth_DoeWU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IN1thM |
+| **Video de exposicion TP** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u201910317_upc_edu_pe/IQA8WxbYbYtYR7Y4d6nkQrEOASW3B-y17sYD0hWGAwh5cqg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UX5Hbc |
+| **Video de exposicion TB2** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u201910317_upc_edu_pe/IQAJlwle7yd8R4AIX1TIc0UeAfpAPPIufjxgb8RdQBLaC9A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=f4OAqb |
+| **Video de exposicion TF** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202211168_upc_edu_pe/IQAn-znf9zUWT5gD76S13pJfAdRm7MT7zJB33EltZDlnM4g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rIuLBV |
