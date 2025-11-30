@@ -6844,29 +6844,29 @@ En resumen,
 
 # Conclusiones
 
-- **Integración tecnológica completa:**
-SmartParking UPC logró combinar componentes IoT, web y móvil dentro de una arquitectura modular y escalable basada en microservicios, garantizando interoperabilidad entre hardware (ESP32) y software (API REST, Angular, Flutter).
+- **Integración tecnológica completa del sistema:**  
+SmartParking UPC logró una integración efectiva entre los componentes IoT, web y móvil dentro de una arquitectura modular y escalable basada en microservicios, garantizando la interoperabilidad entre el hardware (ESP32) y el software (API REST, Angular, Flutter), así como una comunicación eficiente mediante servicios en la nube.
 
-- **Automatización y eficiencia operativa:**
-El sistema permitió automatizar procesos críticos como detección de vehículos, reservas, liberación automática de espacios y registro de ausencias, reduciendo la carga manual de los administradores y mejorando la rotación de estacionamientos.
+- **Automatización y eficiencia operativa del proceso de gestión de estacionamientos:**  
+El sistema permitió automatizar procesos críticos como la detección de vehículos, la reserva de espacios, la liberación automática de cupos y el registro de ausencias, reduciendo significativamente la intervención manual y mejorando la eficiencia operativa de los administradores del estacionamiento.
 
-- **Desarrollo ágil y controlado:**
-El uso de GitFlow, Conventional Commits y Semantic Versioning, junto con la metodología ágil por sprints, permitió un desarrollo ordenado, trazable y colaborativo, con pruebas Gherkin que garantizaron la calidad funcional del producto.
+- **Desarrollo ágil, trazable y controlado del producto:**  
+La adopción de GitFlow, Conventional Commits y Semantic Versioning, junto con la metodología ágil basada en sprints, permitió llevar un proceso ordenado, colaborativo y altamente trazable. Asimismo, el uso de escenarios Gherkin y criterios de aceptación garantizó una validación constante de la calidad funcional del sistema.
 
-- **Impacto institucional y experiencia de usuario:**
-SmartParking fortalece la gestión sostenible y moderna del campus UPC, ofreciendo una experiencia UI/UX intuitiva y coherente para conductores y administradores, contribuyendo a la digitalización eficiente de los servicios universitarios.
+- **Impacto institucional y experiencia de usuario mejorada:**  
+SmartParking contribuye directamente a una gestión moderna y sostenible del campus UPC, ofreciendo una experiencia de usuario intuitiva, coherente y eficiente tanto para conductores como para administradores, fortaleciendo el proceso de digitalización de los servicios universitarios.
 
-- **Integración funcional del ecosistema IoT–Cloud:**
-Durante este sprint se logró consolidar la comunicación efectiva entre los prototipos IoT (ESP32, sensores ultrasónicos y LEDs RGB) y los servicios en la nube mediante ThingSpeak, permitiendo transmitir datos en tiempo real sobre ocupación y disponibilidad de espacios.
+- **Consolidación del ecosistema IoT–Cloud:**  
+Durante este sprint se logró establecer una comunicación estable y efectiva entre los dispositivos IoT (ESP32, sensores ultrasónicos y LEDs RGB) y los servicios en la nube mediante la plataforma ThingSpeak, garantizando la transmisión de datos en tiempo real sobre disponibilidad y ocupación de los espacios de estacionamiento.
 
-- **Prototipo de monitoreo operativo 100% funcional:**
-Se completó la lógica de detección, visualización y reporte del estado de los estacionamientos, incluyendo lectura de distancias, actualización de LEDs, renderizado en pantalla OLED y envío de métricas, demostrando un flujo estable end-to-end en el sistema de monitoreo.
+- **Prototipo operativo end-to-end completamente funcional:**  
+Se finalizó la lógica de detección, visualización y reporte de estado de los estacionamientos, incluyendo medición de distancias, actualización visual mediante LEDs, despliegue de información en pantallas OLED y envío de métricas a la nube, validando un flujo completo y estable desde el dispositivo físico hasta la plataforma web.
 
-- **Arquitectura alineada al diseño planteado:**
-Este sprint permitió validar que la arquitectura modular definida (IoT → Cloud → Servicios → Frontend) soporta adecuadamente la captura, procesamiento y exposición de datos, sentando las bases para la futura integración con la aplicación móvil y el dashboard web.
+- **Validación de la arquitectura definida:**  
+Este sprint permitió verificar que la arquitectura estructurada (IoT → Cloud → Backend → Frontend) responde adecuadamente a los requerimientos funcionales del sistema, sentando las bases para futuras escalas del proyecto y la incorporación de nuevas funcionalidades.
 
-- **Mejoras significativas en la experiencia de usuario administrativo:**
-La información recolectada desde los dispositivos ahora puede visualizarse de forma consolidada en la nube, lo que habilita futuras funcionalidades como dashboards, indicadores y alertas, optimizando la gestión operativa del estacionamiento.
+- **Mejoras significativas en la gestión administrativa:**  
+La centralización de la información proveniente de los dispositivos en la nube habilita la implementación de futuros dashboards, indicadores de rendimiento y sistemas de alerta, optimizando la toma de decisiones operativas y el control sobre el uso del estacionamiento.
 
 # Bibliografía
 
