@@ -1,13 +1,12 @@
-# <center>Informe del Trabajo Final</center>
-
 <p align="center">
     <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png"></img><br>
     <strong>Universidad Peruana de Ciencias Aplicadas</strong><br>
-    <strong>Ingeniería de Software - Ciclo 7</strong><br>
-    <strong>1ASI0572 - 202520 - Desarrollo de Soluciones IoT</strong><br>
+    <strong>Ingeniería de Software - Ciclo 2025-20</strong><br>
+    <strong>Código de curso: 1ASI0572</strong> <br>
+    <strong>Nombre del curso: Desarrollo de Soluciones IoT</strong><br>
     <strong>NRC: 3475</strong><br>
     <strong>Profesor: Marco Antonio Leon Baca </strong><br>
-    <br>Informe de Trabajo Final
+    <br><strong>Informe de Trabajo Final</strong>
 </p>
 
 <p align="center">
@@ -19,18 +18,19 @@
 
 <div align="center">
 
-|               Apellidos y Nombres                |    Código    |
-| :---------------------------------: | :--------: |
-| Salgado Luna, Fernando Brian  | u202212023 |
-| Ruiz Blas, Luciano Stefano  | U20211F978 |
-| Linares Tejada, Leonardo Félix Jesús  | u202211168 |
-| Chávez Rojas, Carlos Raúl Guillermo  | u201910317 |
-| Aquije Quiroga, Luis Enrique  | u202114936 |
+|   Código   |          Apellidos y Nombres         |
+| :--------: | :----------------------------------: |
+| u202212023 |     Salgado Luna, Fernando Brian     |
+| U20211F978 |      Ruiz Blas, Luciano Stefano      |
+| u202211168 | Linares Tejada, Leonardo Félix Jesús |
+| u201910317 |  Chávez Rojas, Carlos Raúl Guillermo |
+| u202114936 |     Aquije Quiroga, Luis Enrique     |
+
 
 </div>
 
 <p align="center">
-    <strong>Octubre, 2025</strong>
+    <strong>Noviembre, 2025</strong>
 </p>
 
 <div style="page-break-after: always;"></div>
@@ -92,26 +92,22 @@
       </td>
     </tr>
     <tr>
-      <td>xx</td>
-      <td>xx</td>
+      <td>13/10/2025</td>
+      <td>Leonardo Linares</td>
       <td>
         <ul>
-          <li>xx</li>
-          <li>xx</li>
-          <li>xx</li>
-          <li>xx</li>
+          <li>Capítulo VI: Sprint 2</li>
+          <li>Frontend y Backend</li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td>xx</td>
-      <td>xx</td>
+      <td>29/11/2025</td>
+      <td>Leonardo Linares</td>
       <td>
         <ul>
-          <li>xx</li>
-          <li>xx</li>
-          <li>xx</li>
-          <li>xx</li>
+          <li>Capítulo VI: Sprint 3</li>
+          <li>Modificaciones finales en el Frontend, Backend y Dispositivo IoT</li>
         </ul>
       </td>
     </tr>
@@ -144,7 +140,7 @@ En esta sección, regirstraremos los cambios y logros que se completaron en cada
          - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
          - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
    * [1.3. Segmentos objetivo](#13-segmentos-objetivo)
-- [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation-analysis)
+- [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
    * [2.1. Competidores](#21-competidores)
       + [2.1.1. Análisis competitivo](#211-análisis-competitivo)
       + [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
@@ -265,16 +261,36 @@ En esta sección, regirstraremos los cambios y logros que se completaron en cada
       + [6.1.3. Source Code Style Guide & Conventions](#613-source-code-style-guide--conventions)
       + [6.1.4. Software Deployment Configuration](#614-software-deployment-configuration)
    * [6.2. Landing Page, Services & Applications Implementation](#62-landing-page-services--applications-implementation)
-      + [6.2.X. Sprint n](#62x-sprint-n)
-         - [6.2.X.1. Sprint Planning n](#62x1-sprint-planning-n)
-         - [6.2.X.2. Aspect Leaders and Collaborators](#62x2-aspect-leaders-and-collaborators)
-         - [6.2.X.3. Sprint Backlog n](#62x3-sprint-backlog-n)
-         - [6.2.X.4. Development Evidence for Sprint Review](#62x4-development-evidence-for-sprint-review)
-         - [6.2.X.5. Testing Suite Evidence for Sprint Review](#62x5-testing-suite-evidence-for-sprint-review)
-         - [6.2.X.6. Execution Evidence for Sprint Review](#62x6-execution-evidence-for-sprint-review)
-         - [6.2.X.7. Services Documentation Evidence for Sprint Review](#62x7-services-documentation-evidence-for-sprint-review)
-         - [6.2.X.8. Software Deployment Evidence for Sprint Review](#62x8-software-deployment-evidence-for-sprint-review)
-         - [6.2.X.9. Team Collaboration Insights during Sprint](#62x9-team-collaboration-insights-during-sprint)
+      + [6.2.1. Sprint 1](#621-sprint-1)
+         - [6.2.1.1. Sprint Planning 1](#6211-sprint-planning-1)
+         - [6.2.1.2. Aspect Leaders and Collaborators](#6212-aspect-leaders-and-collaborators)
+         - [6.2.1.3. Sprint Backlog 1](#6213-sprint-backlog-1)
+         - [6.2.1.4. Development Evidence for Sprint Review](#6214-development-evidence-for-sprint-review)
+         - [6.2.1.5. Testing Suite Evidence for Sprint Review](#6215-testing-suite-evidence-for-sprint-review)
+         - [6.2.1.6. Execution Evidence for Sprint Review](#6216-execution-evidence-for-sprint-review)
+         - [6.2.1.7. Services Documentation Evidence for Sprint Review](#6217-services-documentation-evidence-for-sprint-review)
+         - [6.2.1.8. Software Deployment Evidence for Sprint Review](#6218-software-deployment-evidence-for-sprint-review)
+         - [6.2.1.9. Team Collaboration Insights during Sprint](#6219-team-collaboration-insights-during-sprint)
+      + [6.2.2. Sprint 2](#622-sprint-2)
+         - [6.2.2.1. Sprint Planning 2](#6221-sprint-planning-2)
+         - [6.2.2.2. Aspect Leaders and Collaborators](#6222-aspect-leaders-and-collaborators)
+         - [6.2.2.3. Sprint Backlog 2](#6223-sprint-backlog-2)
+         - [6.2.2.4. Development Evidence for Sprint Review](#6224-development-evidence-for-sprint-review)
+         - [6.2.2.5. Testing Suite Evidence for Sprint Review](#6225-testing-suite-evidence-for-sprint-review)
+         - [6.2.2.6. Execution Evidence for Sprint Review](#6226-execution-evidence-for-sprint-review)
+         - [6.2.2.7. Services Documentation Evidence for Sprint Review](#6227-services-documentation-evidence-for-sprint-review)
+         - [6.2.2.8. Software Deployment Evidence for Sprint Review](#6228-software-deployment-evidence-for-sprint-review)
+         - [6.2.2.9. Team Collaboration Insights during Sprint](#6229-team-collaboration-insights-during-sprint)
+      + [6.2.3. Sprint 3](#623-sprint-3)
+         - [6.2.3.1. Sprint Planning 3](#6231-sprint-planning-3)
+         - [6.2.3.2. Aspect Leaders and Collaborators](#6232-aspect-leaders-and-collaborators)
+         - [6.2.3.3. Sprint Backlog 3](#6233-sprint-backlog-3)
+         - [6.2.3.4. Development Evidence for Sprint Review](#6234-development-evidence-for-sprint-review)
+         - [6.2.3.5. Testing Suite Evidence for Sprint Review](#6235-testing-suite-evidence-for-sprint-review)
+         - [6.2.3.6. Execution Evidence for Sprint Review](#6236-execution-evidence-for-sprint-review)
+         - [6.2.3.7. Services Documentation Evidence for Sprint Review](#6237-services-documentation-evidence-for-sprint-review)
+         - [6.2.3.8. Software Deployment Evidence for Sprint Review](#6238-software-deployment-evidence-for-sprint-review)
+         - [6.2.3.9. Team Collaboration Insights during Sprint](#6239-team-collaboration-insights-during-sprint)
    * [6.3. Validation Interviews](#63-validation-interviews)
       + [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
       + [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
@@ -302,57 +318,77 @@ colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen obj
   <tr>
     <td>Trabaja en equipo para proporcionar liderazgo en forma conjunta</td>
     <td>
-        <p>
-        TB1:
-        <p/>
-        Luciano Ruiz: Distribui tareas equitativas y por fortalezas de cada miembro del equipo. Además, proporcione apoyo a mis companeros de equipo en sus tareas para un mejor desenvolvimiento.
-        <p/>
-        Fernando: Colaboré en el desarrollo de los Bounded Contexts de Identity & Access Management y Parking Management, además de participar activamente en la planificación y coordinación del equipo para asegurar el cumplimiento de los objetivos del proyecto.
-        <p/>
-        Leonardo: A partir de la reunion de equipo, logre hacer mis partes del los capitulos I-III, además de explayar a fondo los Bounded Contexts de Time Tracking y Penalty Management.
-        <p/>
-        Carlos: Contribuí en el desarrollo de los Bounded Contexts de Analytics & Reporting y Notification, además de participar en la elaboración de los diagramas C4 y la arquitectura del sistema para garantizar una solución robusta y escalable.
-        <p/>
-        Luis Aquije: Participé en el desarrollo de los Bounded Contexts de Reservation Management y Parking Management, además de colaborar en la definición de la arquitectura del sistema y la integración de los componentes IoT.
-        <p/>
-        TP1:
-        <p/>
-        Luciano Ruiz: Distribui las tareas nuevamente para esta nueva entrega, de manera justa y que favorezca las habilidades del equipo. Además de aportar ayuda en todo momento.
-        <p/>
-        Fernando: 
-        <p/>
-        Leonardo: A partir de la reunion de equipo, logre hacer mis partes del los capitulos V-VI, corregir a fondo el documento, y la creación de los wireframes y mockups.
-        <p/>
-        Carlos: 
-        <p/>
-        Luis Aquije: 
+        <b><p>TB1:</p></b>
+        <p>Luciano Ruiz: Distribuí tareas equitativas y por fortalezas de cada miembro del equipo. Además, proporcioné apoyo continuo para el correcto desenvolvimiento de cada integrante.</p>
+        <p>Fernando Salgado: Colaboré en el desarrollo de los Bounded Contexts de Identity & Access Management y Parking Management, además de participar activamente en la planificación.</p>
+        <p>Leonardo Linares: Elaboré los capítulos I-III y desarrollé los Bounded Contexts de Time Tracking y Penalty Management.</p>
+        <p>Carlos Chávez: Contribuí en los Bounded Contexts de Analytics & Reporting y Notification, además de apoyar en los diagramas C4.</p>
+        <p>Luis Aquije: Desarrollé los Bounded Contexts de Reservation Management y Parking Management y apoyé la integración IoT.</p>
+        <b><p>TP1:</p></b>
+        <p>Luciano Ruiz: Redistribuí tareas priorizando habilidades técnicas del equipo.</p>
+        <p>Fernando Salgado: Implementé vistas de Notifications y History.</p>
+        <p>Leonardo Linares: Redacté capítulos V-VI, realicé correcciones generales y diseñé wireframes.</p>
+        <p>Carlos Chávez: Elaboré diagramas de despliegue y consolidé documentación técnica.</p>
+        <p>Luis Aquije: Realicé validación funcional del Landing Page.</p>
+        <b><p>TB2:</p></b>
+        <p>Luciano Ruiz: Definí sprints y desarrollé la simulación en Wokwi junto al backend.</p>
+        <p>Fernando Salgado: Establecí base estructural del frontend.</p>
+        <p>Leonardo Linares: Documenté el Sprint 2.</p>
+        <p>Carlos Chávez: Estructuré arquitectura de datos y sistemas de reportes.</p>
+        <p>Luis Aquije: Realicé pruebas funcionales dese simulación IoT.</p>
+        <b><p>TF:</p></b>
+        <p>Luciano Ruiz: Lideró la integración definitiva entre backend, Edge API e IoT, consolidando la arquitectura funcional.</p>
+        <p>Fernando Salgado: Finalizó el desarrollo del Frontend Web y Mobile, asegurando una experiencia de usuario consistente.</p>
+        <p>Leonardo Linares: Se encargó de la documentación final, revisión del código y organización de versiones.</p>
+        <p>Carlos Chávez: Apoyó en los últimos ajustes visuales del frontend móvil y documentación funcional.</p>
+        <p>Luis Aquije: Desarrolló y consolidó la lógica completa del backend.</p>
     </td>
     <td>
-        TB1: En esta entrega logramos trabajar en equipo, apoyándonos mutuamente y colaborando en la redacción del informe. Cada uno de los integrantes participó activamente en el desarrollo de las secciones asignadas, lo que permitió un avance significativo en el proyecto. La comunicación constante y la disposición para ayudar a los demás fueron clave para el éxito de esta entrega.</p>
-        TP1: </p>
+        <p>TB1: Se evidenció trabajo colaborativo eficaz a través de una correcta asignación de funciones y comunicación constante.</p>
+        <p>TP1: Se consolidó el liderazgo compartido con resultados funcionales visibles en el Sprint 1.</p>
+        <p>TB2: Se fortaleció la coordinación técnica para cumplir eficientemente objetivos del Sprint 2.</p>
+        <p>TF: En el Trabajo Final, el equipo demostró liderazgo colaborativo integral logrando integrar frontend, backend e IoT como un solo sistema operativo.</p>
      </td>
   </tr>
+
   <tr>
-    <td>Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.</td>
+    <td>Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos</td>
     <td>
-      <p>
-        TB1:
-        <p/>
-        Luciano Ruiz: Estableci los sprints, participe en el capitulo IV apoyando en la planificación de nuestra solución.
-        <p/>
-        Fernando: Establecí las bases para el desarrollo de la interfaz de usuario y la experiencia móvil, además de coordinar las tareas de frontend y backend para asegurar una integración fluida entre los componentes del sistema.
-        <p/>
-        Leonardo: Ayude en la elaboración de los capitulos V-VI con la cración de los wireframes, mockups y user flows.
-        <p/>
-        Carlos: 
-        <p/>
-        Luis Aquije: 
+        <b><p>TB1:</p></b>
+        <p>Luciano Ruiz: Apoyó planificación inicial del proyecto.</p>
+        <p>Fernando Salgado: Diseñó interfaces en web y móvil.</p>
+        <p>Leonardo Linares: Desarrolló análisis competitivo y entrevistas.</p>
+        <p>Carlos Chávez: Planificó arquitectura y métricas.</p>
+        <p>Luis Aquije: Coordinó la integración IoT.</p>
+        <b><p>TP1:</p></b>
+        <p>Luciano Ruiz: Lideró planificación Sprint 1.</p>
+        <p>Fernando Salgado: Coordinó integración frontend.</p>
+        <p>Leonardo Linares: Diseñó user flows y prototipos.</p>
+        <p>Carlos Chávez: Organizó tareas en GitHub Projects.</p>
+        <p>Luis Aquije: Validó cumplimiento técnico.</p>
+        <b><p>TB2:</p></b>
+        <p>Luciano Ruiz: Desarrolló simulación y backend.</p>
+        <p>Fernando Salgado: Ajustó frontend.</p>
+        <p>Leonardo Linares: Documentó Sprint 2.</p>
+        <p>Carlos Chávez: Desarrolló reportes.</p>
+        <p>Luis Aquije: Validó pruebas.</p>
+        <b><p>TF:</p></b>
+        <p>Luciano Ruiz: Planificó etapas finales del proyecto.</p>
+        <p>Fernando Salgado: Cerró desarrollo Frontend.</p>
+        <p>Leonardo Linares: Consolidó documentación final.</p>
+        <p>Carlos Chávez: Validó estructura de arquitectura.</p>
+        <p>Luis Aquije: Garantizó estabilidad backend.</p>
+    </td>
     <td>
-    TB1: En esta entrega, logramos establecer un entorno colaborativo e inclusivo, donde cada miembro del equipo pudo expresar sus ideas y contribuir al desarrollo del proyecto. La planificación de tareas y el cumplimiento de objetivos fueron fundamentales para avanzar en la redacción del informe y en la elaboración de los diagramas y documentos requeridos. La comunicación constante y el uso del tablero Kanban facilitaron la organización y el seguimiento de las tareas asignadas.</p>
-    TP1: </p>
-  </td>
+        <p>TB1: Se estableció un ambiente cooperativo desde el inicio.</p>
+        <p>TP1: Organización efectiva bajo metodología ágil.</p>
+        <p>TB2: Cumplimiento oportuno del Sprint 2.</p>
+        <p>TF: El equipo ejecutó el proyecto final de forma organizada cumpliendo objetivos técnicos y documentales.</p>
+    </td>
   </tr>
+
 </table>
+
 
 # Capítulo I: Introducción
 
@@ -5150,8 +5186,6 @@ El diseño visual se basa en los principios de proximidad, alineación, contrast
 <img src="https://i.imgur.com/BTBcQYZ.png" width="55%" />
 <img src="https://i.imgur.com/h5C3dCf.png" width="55%" />
 
-Link: https://iot-si0572-3475-grupo3.github.io/landing-page/
-
 ## 5.4. Applications UX/UI Design
 
 ### 5.4.1. Applications Wireframes
@@ -5292,6 +5326,7 @@ Este prototipo permite simular la navegación real del usuario y sirve como guí
 <img src="https://i.imgur.com/i9DOlzJ.png" width="75%" />
 
 Link User: https://www.figma.com/proto/GTZj2RO4JUsdBDxsrO7nVV/SafePark?node-id=2-418&t=03ju0Sb7p0VKa1ap-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2%3A418&show-proto-sidebar=1
+
 Link Admin: https://www.figma.com/proto/GTZj2RO4JUsdBDxsrO7nVV/SafePark?node-id=341-7485&t=03ju0Sb7p0VKa1ap-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=341%3A7485&show-proto-sidebar=1
 
 # Capítulo VI: Product Implementation, Validation & Deployment
@@ -5350,31 +5385,31 @@ Adjuntamos los enlaces para visualizar los repositorios de la organización Smar
 
 - **Repositorio de Landing Page**:
   
-  https://github.com/SmartParking-UPC/landing-page.git
+  https://github.com/Iot-SI0572-3475-Grupo3/landing-page
   
   Elaborado con HTML5, CSS3 y JavaScript.
 
 - **Repositorio de Web Application**:
   
-  https://github.com/SmartParking-UPC/web-application.git
+  https://github.com/Iot-SI0572-3475-Grupo3/smartparking-frontend
   
   Elaborado con Angular Framework, TypeScript y Tailwind CSS.
 
 - **Repositorio de Web Services (RESTful API)**:
   
-  https://github.com/SmartParking-UPC/web-services.git
+  https://github.com/Iot-SI0572-3475-Grupo3/smartparking-backend
   
   Elaborado con Spring Boot y Java.
 
 - **Repositorio de Mobile Application**:
   
-  https://github.com/SmartParking-UPC/mobile-application.git
+  https://github.com/Iot-SI0572-3475-Grupo3/smartparking-mobile
   
   Elaborado con Flutter y Dart.
 
 - **Repositorio del Documento del Proyecto**:
   
-  https://github.com/SmartParking-UPC/project-report.git
+  https://github.com/Iot-SI0572-3475-Grupo3/final-project-report-main
   
   Elaborado en Markdown.
 
@@ -5531,6 +5566,8 @@ Este sprint establece los cimientos técnicos y arquitectónicos sobre los cuale
 
 #### 6.2.1.4. Development Evidence for Sprint Review
 
+[Esta sección se completará con tabla de commits]
+
 #### 6.2.1.5. Testing Suite Evidence for Sprint Review
 
 ## IAM (Identity and Access Management) Bounded Context
@@ -5577,7 +5614,6 @@ Feature: Gestión de perfil personal
     When Modifica sus datos personales y guarda los cambios
     Then El sistema debe actualizar la información y mostrar un mensaje de confirmación
 ```
-
 #### 6.2.1.6. Execution Evidence for Sprint Review
 
 Sprint 1: En este entregable, hemos logrado desarrollar la Landing Page y parte del Web Application para nuestra Startup SmartParking.
@@ -5622,6 +5658,7 @@ Se ha creado un Github Page en el repositorio de la Landing Page, para su despli
 
 <img src="https://i.imgur.com/bIHBAlb.png" width="75%" />
 
+Link: https://iot-si0572-3475-grupo3.github.io/landing-page/
 
 #### Evidencias Web Application
 
@@ -5641,21 +5678,1219 @@ Web Application En las siguientes imágenes se evidencia la colaboración activa
 
 <img src="https://i.imgur.com/jPtuTun.png" width="75%" />
 
+### 6.2.2. Sprint 2
 
+#### 6.2.2.1. Sprint Planning 2
+
+| **Sprint #** | Sprint 2 |
+|--------------|----------|
+| **Sprint Planning Background** | |
+| **Date** | 2025-11-12 |
+| **Time** | 07:00 PM |
+| **Location** | Reunión virtual vía Discord|
+| **Prepared By** | Luciano Ruiz |
+| **Attendees (to planning meeting)** | Todos los miembros del equipo |
+| **Sprint Goal & User Stories** | |
+| **Sprint 2 Goal** | Para este segundo avance, nos centramos en establecer el backend y frontend del proyecto. A la vez, se logró un primer avance en la integración y simulación con los dispositivos IoT, obteniendo resultados deseados, con el objetivo de establecer la conexión entre ambos aspectos. |
+| **Sprint 2 Velocity** | 96 story points |
+| **Sum of Story Points** | 96 story points |
+
+#### 6.2.2.2. Aspect Leaders and Collaborators
+
+A continuación explicamos la organización que tuvimos con respecto al Frontend, Backend y dispositivos IOT a la hora de elaborar nuestros entregables de este Sprint.
+
+| Team Member (Last Name, First Name) | GitHub Username | Frontend | Backend | IOT |
+|------------------------------------|-----------------|---------------------|---------------|------|
+| Salgado Luna, Fernando Brian | fersalgado26 | C | C | C |
+| Ruiz Blas, Luciano Stefano | LucianRuiz | L | L | L |
+| Linares Tejada, Leonardo Félix Jesús | LeoShadic345 | C | C | C |
+| Chávez Rojas, Carlos Raúl Guillermo | CarlosChavez19 | C | C | C |
+| Aquije Quiroga, Luis Enrique | LuisAquije123 | C | C | C |
+
+**Leyenda:** L = Leader, C = Collaborator
+
+#### 6.2.2.3. Sprint Backlog 2
+
+El Sprint 2 se enfoca en el desarrollo de las historias de usuario para el frontend y el backend, y como se conectan con nuestra simulación de dispositivos IoT
+
+| User Story | | Work-Item / Task | | | | | |
+|------------|--|------------------|--|--|--|--|--|
+| **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| TS02 | API Gestión Reservas | T8.1 | Endpoints CRUD Reservas | Implementar endpoints para crear, listar y cancelar reservas con validaciones | 8 | Leonardo Linares | Done |
+| TS02 | API Gestión Reservas | T8.2 | Validación reglas de reserva | Implementar reglas: evitar doble reserva, validar disponibilidad y horarios | 5 | Carlos Chávez | Done |
+| TS02 | API Gestión Reservas | T8.3 | Manejo de errores reserva | Implementar respuestas de error (400, 409, 500) y logs ante inconsistencias | 4 | Luciano Ruiz | Done |
+| US04 | Crear Nueva Reserva | T8.4 | UI de creación reserva | Formulario con validación de horarios y disponibilidad | 6 | Fernando Salgado | Done |
+| US04 | Crear Nueva Reserva | T8.5 | Confirmación de reserva | Implementar pantalla/modal de confirmación de reserva exitosa | 3 | Luis Aquije | Done |
+| US04 | Crear Nueva Reserva | T8.6 | Manejo de errores UX | Mostrar mensajes claros si no hay espacio, horarios inválidos o conflicto de reservas | 3 | Luciano Ruiz | Done |
+| US05 | Ver Estado Reservas | T8.7 | Vista mis reservas | Listar reservas activas y pasadas con estado y tiempo restante | 5 | Luis Aquije | Done |
+| US05 | Ver Estado Reservas | T8.8 | Filtro y paginación | Agregar filtros por fecha/estado y paginación para historial largo | 3 | Fernando Salgado | Done |
+| US06 | Cancelar Reserva | T8.9 | Endpoint cancelación | Implementar endpoint seguro para cancelar reserva | 4 | Carlos Chávez | Done |
+| US06 | Cancelar Reserva | T8.10 | UI botón cancelar | Añadir botón de cancelación con confirmación | 3 | Luis Aquije | Done |
+| TS03 | Integración IoT ESP32 | T9.1 | Comunicación bidireccional | Implementar MQTT/WebSocket para envío de eventos ESP32 ↔ backend | 10 | Luciano Ruiz | Done |
+| TS03 | Integración IoT ESP32 | T9.2 | Protocolo de mensajes | Diseñar y documentar payloads JSON para llegada, salida y estado | 4 | Leonardo Linares | Done |
+| US09 | Monitoreo Estado Espacios | T9.3 | Dashboard en tiempo real | Vista en tiempo real de espacios libres/ocupados | 8 | Luis Aquije | Done |
+| US09 | Monitoreo Estado Espacios | T9.4 | Servicio de actualización | Implementar suscripción a MQTT/WebSocket para cambios instantáneos | 4 | Carlos Chávez | Done |
+| US07 | Confirmación Automática Llegada | T9.5 | Simulación llegada | Simular evento “vehículo detectado” desde ESP32 | 8 | Luciano Ruiz | Done |
+| US07 | Confirmación Automática Llegada | T9.6 | Validación de llegada | Backend debe validar reserva activa y marcar inicio de sesión | 4 | Fernando Salgado | Done |
+| US08 | Finalización Automática Sesión | T9.7 | Simulación salida | Simular evento IoT de retiro del vehículo | 6 | Luis Aquije | Done |
+| US08 | Finalización Automática Sesión | T9.8 | Liberar espacio | Actualizar backend y liberar espacio automáticamente | 4 | Carlos Chávez | Done |
+| US10 | Indicación Visual Espacio | T9.9 | Encendido LED | Encender LED correspondiente desde el backend mediante IoT | 4 | Luciano Ruiz | Done |
+| US10 | Indicación Visual Espacio | T9.10 | Manejo de error LED | Reportar si el LED no responde o el dispositivo falla | 3 | Leonardo Linares | Done |
+| US12 | Visualización Tiempo en Vivo | T10.1 | Temporizador UI | Mostrar tiempo en vivo de la sesión | 5 | Fernando Salgado | Done |
+| US12 | Visualización Tiempo en Vivo | T10.2 | Resync tiempo | Recalcular tiempo si se pierde conexión o se refresca pantalla | 3 | Luis Aquije | Done |
+| US11 | Cronometraje Automático | T10.3 | Lógica cronómetro | Activar cronómetro al detectar evento de llegada IoT | 5 | Leonardo Linares | Done |
+| US11 | Cronometraje Automático | T10.4 | Fin automático | Detener cronómetro al recibir evento de salida y registrar duración | 3 | Carlos Chávez | Done |
+| US14 | Registro Automático Ausencias | T11.1 | Detección de ausencia | Detectar ausencia si el usuario no llega en el tiempo límite | 6 | Luciano Ruiz | Done |
+| US14 | Registro Automático Ausencias | T11.2 | Registro penalización | Registrar penalización automática en backend | 3 | Fernando Salgado | Done |
+| TS04 | Sistema Notificaciones | T12.1 | Servicio push backend | Configurar Firebase/OneSignal para notificaciones automáticas | 8 | Carlos Chávez | Done |
+| TS04 | Sistema Notificaciones | T12.2 | Colas de reintento | Implementar cola para reintentos si falla una notificación | 4 | Leonardo Linares | Done |
+| US22 | Notificaciones Reserva | T12.3 | UI notificaciones | Mostrar notificaciones relacionadas a la reserva | 5 | Luis Aquije | Done |
+| US22 | Notificaciones Reserva | T12.4 | Envío eventos reserva | Backend envía aviso al crear/modificar/cancelar reserva | 4 | Luciano Ruiz | Done |
+| US23 | Notificaciones Sesión | T12.5 | Inicio/fin sesión | Enviar notificaciones automáticas al iniciar y finalizar sesión | 4 | Leonardo Linares | Done |
+| US23 | Notificaciones Sesión | T12.6 | Alertas de tiempo | Generar alerta cuando queda poco tiempo de sesión | 3 | Carlos Chávez | Done |
+| US24 | Notificaciones Penalizaciones | T12.7 | Envío penalizaciones | Notificar penalizaciones por ausencia o tardanza | 4 | Carlos Chávez | Done |
+| US24 | Notificaciones Penalizaciones | T12.8 | Registro historial penalizaciones | Guardar historial de penalizaciones notificadas | 3 | Luciano Ruiz | Done |
+| US18 | Dashboard Administrativo | T13.1 | Vista admin | Ver métricas de uso, reservas, usuarios y ocupación | 10 | Fernando Salgado | Done |
+| US18 | Dashboard Administrativo | T13.2 | Widgets gráficos | Agregar gráficos de uso por día/semana | 4 | Luis Aquije | Done |
+| US19 | Gestión Usuarios | T13.3 | CRUD usuarios | Crear endpoints y vistas para CRUD de usuarios | 8 | Leonardo Linares | Done |
+| US19 | Gestión Usuarios | T13.4 | Suspensiones | Implementar suspensión/reactivación de usuarios | 4 | Carlos Chávez | Done |
+| US21 | Reportes y Métricas | T13.5 | Generador reportes | Generar reportes de uso de espacios y penalizaciones | 6 | Carlos Chávez | Done |
+| US21 | Reportes y Métricas | T13.6 | Exportación PDF/CSV | Implementar exportación en PDF o CSV | 4 | Luciano Ruiz | Done |
+| US25 | Configuración Preferencias | T14.1 | UI preferencias | Configurar preferencias de alertas y notificaciones | 5 | Luis Aquije | Done |
+| US25 | Configuración Preferencias | T14.2 | Guardado preferencias | Guardar preferencias en backend y sincronizar | 3 | Fernando Salgado | Done |
+
+
+#### 6.2.2.4. Development Evidence for Sprint Review
+
+**Repository: smartparking-frontend**
+
+| **Repository**        | **Branch**        | **Commit Id** | **Commit Message**                                                         | **Commit Message Body**                                            | **Committed on (Date)** |
+| --------------------- | ----------------- | ------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------- |
+| smartparking-frontend | main              | ffbb433e7074e48c334576abeb2c71fafd09da0a | initial commit                                                             | Initial commit — setup of project structure.                       | Oct 7, 2025             |
+| smartparking-frontend | develop           | bfa6fd56d5173246d6a3fd062e200e218c53da2a | Add IAM and navbar components, integrate Tailwind CSS                      | Integrated TailwindCSS and implemented navbar for UI consistency.  | Oct 8, 2025             |
+| smartparking-frontend | develop           | 4b6604202868334d432a7c91061718e0702cd929 | Refactor feature structure and remove unused files                         | Cleaned up redundant folders and components.                       | Oct 8, 2025             |
+| smartparking-frontend | feature/dashboard | 30642e6308774b46c9adb52c1ce13799ac21c355 | Add dashboard feature with main components                                 | Implemented Dashboard with layout, cards, and API integration.     | Oct 8, 2025             |
+| smartparking-frontend | feature/dashboard | 2dcf66c3934a0dd0205ff2da1676d0c64193b1cc | Merge pull request #1 from Iot-SI0572-3475-Grupo3/feature/dashboard        | Integrated dashboard feature branch into main.                     | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | bb0218a9d29f54f87bfc68ba3765b37a3ef69dd4 | feat(profile): add history and profile                                     | Added user history and profile management module.                  | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | 06735e45b26985b0b99c143c5313de07dcc9220a | feat(profile): add profile feature routes                                  | Configured routing for profile section in React Router.            | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | 17df065a90f5294592c76bbb19b7a34e933770b5 | feat(profile): create profile pages for settings and history               | Created profile subpages for settings and history views.           | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | 688a37e1ad0454950d6750b99a3b00b3ddd795b5 | feat(profile): implement reservation history component with pagination     | Added reservation history list with pagination and filters.        | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | 43aa3107f0a8f27317bc88ab809a54b8722a44dc | feat(profile): implement push notifications settings component             | Developed UI for managing push notification preferences.           | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | 30d39bc08a3ce0a0b72ebf92c807c2bd63f32dd1 | feat(profile): add notification preference and reservation history models  | Added TypeScript models for notification and reservation entities. | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | e58fed4789eabd973f1974685e3e83780b81afd0 | Merge remote-tracking branch 'origin/feature/profile' into feature/profile | Merged latest remote updates into profile feature branch.          | Oct 8, 2025             |
+| smartparking-frontend | feature/profile   | 17937e0d5c956d4b57b732735600564c6c08be18 | feat: profile page added                                                   | Initial version of user profile page.                              | Oct 8, 2025             |
+| smartparking-frontend | develop           | 87a25a0a06ae3f930ab1b3a79f1a7ef97078571a | Merge branch 'develop' into feature/profile                                | Merged latest develop branch into profile feature branch.          | Oct 9, 2025             |
+| smartparking-frontend | feature/profile   | 905a3ee028626f6c86c2e5bd35faeacf9e25b0c9 | fix: duplicated profile folder fixed                                       | Removed redundant profile directory to avoid build conflicts.      | Oct 10, 2025            |
+| smartparking-frontend | feature/ui        | be3dcb99d5092d6a88b011f8ecbabce2c851545a | feat: button component added                                               | Added reusable button component with props for type and style.     | Oct 11, 2025            |
+| smartparking-frontend | feature/profile   | 9c65a000051a9c9c028c4b337f60b68bc679bd1d | feat: profile updated                                                      | Updated profile view with dynamic data binding.                    | Oct 11, 2025            |
+| smartparking-frontend | feature/ui        | 8dfa3039098f0306a09c9ab1e4f1ff6708a99c8f | fix: button component fixed                                                | Adjusted button alignment and onClick event handling.              | Oct 22, 2025            |
+| smartparking-frontend | feature/profile   | a1b74e16d5a360469d816ab0136c476f598c7848 | feat: input component added                                                | Implemented reusable input component for login and registration.   | Oct 22, 2025            |
+| smartparking-frontend | feature/profile   | 2b03ffb9e9fe61d2f1eebd3567a99b0334dc2b0b | fix: input component fixed                                                 | Corrected validation logic and input styles for user forms.        | Oct 28, 2025            |
+| smartparking-frontend | feature/profile   | c29e2fb0d4efc46890379b72e7ba6b803910515e | Merge pull request #4 from Iot-SI0572-3475-Grupo3/feature/profile          | Merged profile feature branch into main develop branch.            | Oct 28, 2025            |
+| smartparking-frontend | develop           | 9e4d38ebf88052dbf0f92e8bd252347995c2b55f | feat: httpclient added                                                     | Added HttpClient service integration for API communication.        | Nov 13, 2025            |
+
+**Repository: smartparking-backend**
+
+| **Repository**       | **Branch** | **Commit Id** | **Commit Message**                                       | **Commit Message Body**                                            | **Committed on (Date)** |
+| -------------------- | ---------- | ------------- | -------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------- |
+| smartparking-backend | main       | 270656960cecb749aaf3eea5881558e7aef0eb76 | first commit                                             | Initial backend setup with Spring Boot project structure.          | Nov 6, 2025             |
+| smartparking-backend | develop    | ee196dd5d861a00b75cf20af75130a588a579f73 | Creacion de notificaciones, logica de reservas           | Implemented notification service and reservation management logic. | Nov 9, 2025             |
+| smartparking-backend | develop    | 43a9956326dc9e2c075971e084222b30872e7b98 | Agregar Docker. Agregar logica de expiracion             | Added Docker configuration and token expiration logic.             | Nov 12, 2025            |
+| smartparking-backend | develop    | 7e6c0ebf290f07aec6c5de2f77002a6f9c64ae53 | feat: update correct implementation of swagger and guies | Implemented Swagger configuration and corrected API routes.        | Nov 13, 2025            |
+
+
+#### 6.2.2.5. Testing Suite Evidence for Sprint Review
+
+Como parte del proceso de desarrollo, se llevaron a cabo pruebas de aceptación (Acceptance Tests) correspondientes a las User Stories definidas para este sprint, con el objetivo de validar que cada funcionalidad cumpliera con los criterios de aceptación establecidos y asegurar la calidad del producto entregado.
+
+## Analytics & Reporting Bounded Context
+```gherkin
+Feature: Generación de métricas de uso de estacionamientos
+
+  Scenario: Registro automático de métrica de uso por espacio
+    Given Un vehículo ocupa un espacio de estacionamiento
+    When El sistema recibe los datos desde los sensores IoT
+    Then Debe generar una métrica de uso con hora de inicio, fin y duración
+
+  Scenario: Validación de tiempos de ocupación
+    Given Se genera una métrica de uso
+    When El tiempo de inicio es posterior al tiempo de fin
+    Then El sistema debe invalidar la métrica y registrar un error de datos
+
+  Scenario: Cálculo de duración de ocupación
+    Given Se registra un evento de entrada y salida de vehículo
+    When Se calcula la duración
+    Then El sistema debe asegurar que la duración sea mayor a 0 minutos
+
+
+Feature: Reportes de eficiencia de espacios
+
+  Scenario: Generación de reporte de eficiencia por espacio
+    Given Un administrador solicita un reporte de eficiencia
+    When Se selecciona un rango de fechas válido
+    Then El sistema debe generar un reporte con la tasa de eficiencia por espacio
+
+  Scenario: Validación de rango de eficiencia
+    Given Se genera un reporte de eficiencia
+    When El cálculo de eficiencia excede el 100%
+    Then El sistema debe corregir el valor y registrar el error en el log
+
+  Scenario: Consulta de reportes históricos
+    Given Un administrador accede al panel de reportes
+    When Solicita ver reportes de periodos anteriores
+    Then El sistema debe listar los reportes almacenados en la base de datos
+
+
+Feature: Análisis de patrones de comportamiento de usuarios
+
+  Scenario: Detección de horas pico de uso
+    Given El sistema dispone de datos históricos de ocupación
+    When Se ejecuta el análisis de patrones
+    Then Debe identificar las horas de mayor uso promedio (peakHours)
+
+  Scenario: Cálculo de duración promedio
+    Given Se analizan las métricas de uso de varios usuarios
+    When Se ejecuta la función calculateAverageDuration
+    Then El sistema debe mostrar la duración promedio de ocupación
+
+  Scenario: Generación de patrones de comportamiento
+    Given El sistema ha recopilado métricas de uso por usuario
+    When Se aplica el análisis de patrones
+    Then Se debe generar un patrón de comportamiento anonimizado por usuario
+
+
+Feature: Gestión del dashboard administrativo
+
+  Scenario: Creación de dashboard personalizado
+    Given Un administrador desea configurar su panel de control
+    When Agrega widgets con KPIs relevantes
+    Then El sistema debe crear un dashboard y almacenarlo en caché
+
+  Scenario: Actualización de widgets en el dashboard
+    Given Un dashboard ya existente
+    When El administrador agrega o elimina un widget
+    Then El sistema debe actualizar la configuración y reflejar los cambios en tiempo real
+
+  Scenario: Visualización del dashboard
+    Given Un administrador autenticado accede a su panel
+    When Solicita ver el dashboard configurado
+    Then El sistema debe mostrar todos los KPIs y su estado actual
+
+
+Feature: Exportación de reportes
+
+  Scenario: Exportar reporte a formato PDF
+    Given Un administrador selecciona un reporte generado
+    When Solicita exportarlo en formato PDF
+    Then El sistema debe generar un archivo PDF válido para descarga
+
+  Scenario: Exportar reporte a formato CSV o XLSX
+    Given Un administrador desea procesar los datos en otra herramienta
+    When Selecciona el formato CSV o XLSX
+    Then El sistema debe validar el formato y exportar correctamente el reporte
+
+  Scenario: Validación de formato de exportación
+    Given Un usuario intenta exportar un reporte
+    When Selecciona un formato no soportado
+    Then El sistema debe mostrar un error indicando los formatos válidos (PDF, CSV, XLSX)
+```
+## Space & IoT Management Bounded Context
+```gherkin
+Feature: Gestión de espacios de estacionamiento
+
+  Scenario: Asignar un espacio disponible a una reserva
+    Given Un usuario ha realizado una reserva válida
+    When El sistema ejecuta el comando AssignSpaceCommand
+    Then Debe asignarse un espacio con estado "AVAILABLE" y vincularlo a la reserva
+
+  Scenario: Liberar un espacio ocupado
+    Given Un espacio tiene una reserva activa
+    When El sistema ejecuta el comando ReleaseSpaceCommand
+    Then El estado del espacio debe cambiar a "AVAILABLE" y registrarse el tiempo de uso
+
+  Scenario: Actualizar el estado del espacio
+    Given Un espacio de estacionamiento se encuentra registrado
+    When Se ejecuta el comando UpdateSpaceStatusCommand con estado "MAINTENANCE"
+    Then El sistema debe actualizar su estado y registrar la fecha de última modificación
+
+  Scenario: Consultar espacio por ID
+    Given Un usuario solicita información de un espacio específico
+    When Se ejecuta la consulta GetParkingSpaceByIdQuery
+    Then El sistema debe retornar los datos completos del espacio solicitado
+
+
+Feature: Gestión de dispositivos IoT (ESP32)
+
+  Scenario: Conectar un dispositivo IoT al sistema
+    Given Un dispositivo ESP32 se inicializa con su dirección IP y MAC
+    When Se ejecuta el comando ConnectIoTDeviceCommand
+    Then El sistema debe registrar el dispositivo como conectado y actualizar su última sincronización
+
+  Scenario: Desconectar un dispositivo IoT
+    Given Un dispositivo IoT está actualmente conectado
+    When Se ejecuta el comando DisconnectIoTDeviceCommand
+    Then El sistema debe marcarlo como desconectado y registrar la fecha de desconexión
+
+  Scenario: Consultar estado de los dispositivos IoT
+    Given Un administrador desea conocer el estado de los ESP32
+    When Se ejecuta la consulta GetIoTDeviceStatusQuery
+    Then El sistema debe devolver la lista de dispositivos con su estado de conexión
+
+
+Feature: Gestión de sensores ultrasónicos (HC-SR04)
+
+  Scenario: Actualizar el estado de un sensor
+    Given Un sensor está asociado a un espacio
+    When Se ejecuta el comando UpdateSensorStateCommand con estado "ERROR"
+    Then El sistema debe actualizar el estado del sensor y registrar el evento
+
+  Scenario: Actualizar la distancia detectada por el sensor
+    Given Un sensor detecta un cambio en la distancia medida
+    When Se ejecuta el comando UpdateSensorDistanceCommand
+    Then El sistema debe guardar la nueva distancia y actualizar la hora de detección
+
+  Scenario: Consultar sensor por espacio asociado
+    Given Un administrador solicita información del sensor de un espacio
+    When Se ejecuta la consulta GetSensorByParkingSpaceIdQuery
+    Then El sistema debe devolver los datos del sensor asociado
+
+
+Feature: Gestión de LEDs de los espacios
+
+  Scenario: Cambiar color de LED según estado del espacio
+    Given Un espacio cambia su estado a "OCCUPIED"
+    When Se ejecuta el comando UpdateLEDStatusCommand
+    Then El sistema debe actualizar el color del LED a rojo e informar el cambio
+
+  Scenario: Consultar estado actual de LEDs
+    Given Un administrador desea revisar los LEDs activos
+    When Se ejecuta la consulta LEDQueryService
+    Then El sistema debe listar cada LED con su color y estado operativo
+
+
+Feature: Detección automática de eventos desde sensores
+
+  Scenario: Detección de llegada de vehículo
+    Given Un sensor HC-SR04 detecta un vehículo
+    When Se emite el evento VehicleDetectedEvent
+    Then El sistema debe actualizar el estado del espacio a "OCCUPIED" y emitir StartTimerEvent
+
+  Scenario: Detección de salida de vehículo
+    Given Un vehículo abandona un espacio
+    When Se emite el evento VehicleLeftEvent
+    Then El sistema debe liberar el espacio, emitir StopTimerEvent y registrar la hora de salida
+
+
+Feature: Sincronización y procesamiento de datos IoT
+
+  Scenario: Procesar datos de sensores recibidos
+    Given Un conjunto de datos es enviado desde el ESP32 central
+    When Se emite el evento SensorDataReceived
+    Then El sistema debe actualizar los estados de sensores y espacios correspondientes
+
+  Scenario: Calcular duración total de uso
+    Given Se ha iniciado y detenido un temporizador de ocupación
+    When Se emite el evento CalculateDurationEvent
+    Then El sistema debe registrar la duración total en el historial del espacio
+
+
+Feature: Persistencia y consultas de datos
+
+  Scenario: Guardar información de espacios y sensores
+    Given Se modifican estados o lecturas de dispositivos
+    When Se invoca SpaceRepository o SensorRepository
+    Then El sistema debe persistir los cambios en la base de datos
+
+  Scenario: Consultar disponibilidad de espacios
+    Given Un usuario desea conocer los espacios libres
+    When Se ejecuta GetAllParkingSpacesQuery
+    Then El sistema debe devolver una lista de espacios con estado "AVAILABLE"
+
+  Scenario: Obtener métricas de uso histórico
+    Given Se almacenan registros de tiempo de uso en TimeTrackingRepository
+    When Un administrador solicita reportes de ocupación
+    Then El sistema debe devolver el historial y estadísticas de uso por espacio
+```
+
+## Reservation Management Bounded Context
+```gherkin
+Feature: Reserva de espacios de coworking UPC
+
+  Scenario: Creación exitosa de una reserva
+    Given Un usuario autenticado accede al módulo de reservas
+    When Selecciona un espacio disponible, una fecha y un horario válidos
+    Then El sistema debe registrar la reserva y mostrar un mensaje de confirmación
+
+  Scenario: Intento de reserva en horario ocupado
+    Given Un usuario autenticado accede al módulo de reservas
+    When Selecciona un horario que ya está reservado por otro usuario
+    Then El sistema debe mostrar un mensaje indicando que el espacio no está disponible
+
+Feature: Gestión de reservas del usuario
+
+  Scenario: Visualizar mis reservas
+    Given Un usuario autenticado accede a la sección "Mis reservas"
+    When Solicita ver su historial de reservas
+    Then El sistema debe mostrar una lista con todas sus reservas activas y pasadas
+
+  Scenario: Cancelar una reserva
+    Given Un usuario autenticado accede a "Mis reservas"
+    When Selecciona una reserva futura y confirma su cancelación
+    Then El sistema debe eliminar la reserva y mostrar un mensaje de confirmación
+
+Feature: Recordatorios y notificaciones
+
+  Scenario: Notificación de reserva próxima
+    Given Un usuario tiene una reserva programada
+    When Falte menos de una hora para el inicio
+    Then El sistema debe enviar una notificación recordando la hora y ubicación del espacio
+
+  Scenario: Notificación de cancelación
+    Given Un usuario cancela una reserva confirmada
+    When La acción se completa
+    Then El sistema debe enviar una notificación confirmando la cancelación
+```
+
+## Notification Bounded Context
+```gherkin
+Feature: Notificaciones del sistema SmartParking UPC
+
+  Scenario: Recepción de notificación por reserva confirmada
+    Given Un usuario ha realizado una reserva de estacionamiento
+    When La reserva es confirmada por el sistema
+    Then El sistema debe enviar una notificación con el título "Reserva confirmada" por correo y push
+
+  Scenario: Recepción de notificación por reserva cancelada
+    Given Un usuario tenía una reserva activa
+    When La reserva es cancelada por el usuario o el sistema
+    Then El sistema debe enviar una notificación informando la cancelación
+
+Feature: Preferencias de notificación del usuario
+
+  Scenario: Actualizar preferencias de canal
+    Given Un usuario accede a su configuración de notificaciones
+    When Desactiva las notificaciones por SMS y deja activas las de correo electrónico
+    Then El sistema debe guardar sus preferencias y solo enviarle correos en adelante
+
+  Scenario: Activar horas de silencio
+    Given Un usuario desea no recibir notificaciones durante la noche
+    When Establece sus horas de silencio de 22:00 a 08:00
+    Then El sistema debe respetar ese horario y no enviar notificaciones no urgentes durante ese periodo
+
+Feature: Visualización de notificaciones en la aplicación
+
+  Scenario: Ver listado de notificaciones
+    Given Un usuario autenticado accede a la sección "Notificaciones"
+    When Solicita ver sus notificaciones más recientes
+    Then El sistema debe mostrar una lista con título, mensaje, fecha y estado (leída/no leída)
+
+  Scenario: Marcar notificación como leída
+    Given Un usuario tiene notificaciones sin leer
+    When Selecciona una notificación y la visualiza
+    Then El sistema debe marcarla como leída y actualizar el contador de notificaciones pendientes
+
+Feature: Manejo automático de notificaciones del sistema
+
+  Scenario: Reintento de envío fallido
+    Given Una notificación no pudo enviarse por problemas de conexión
+    When El sistema detecta el fallo
+    Then Debe reintentar enviarla hasta tres veces antes de marcarla como fallida
+
+  Scenario: Expiración de notificación
+    Given Una notificación tiene una fecha de expiración configurada
+    When La fecha actual supera la expiración
+    Then El sistema debe marcar la notificación como expirada y no intentar enviarla
+```
+
+#### 6.2.2.6. Execution Evidence for Sprint Review
+
+Para esta iteración, el equipo de SmartParking se enfocó en la integración e implementación funcional del sistema de monitoreo de espacios de estacionamiento utilizando la plataforma de simulación Wokwi, y la construcción del Frontend. El prototipo combina sensores ultrasónicos, indicadores visuales LED RGB, conexión Wi-Fi y un panel OLED, todos controlados mediante una placa ESP32 DevKit v1.
+
+**Wokwi:**
+
+<img src="https://i.imgur.com/pitm09K.png" width="75%" />
+
+Durante esta ejecución, se lograron los siguientes hitos:
+
+- **Sensores ultrasónicos HC-SR04:** Se configuraron tres sensores independientes, cada uno asignado a una plaza de estacionamiento (A, B y C). Estos miden la distancia entre el vehículo y el sensor para determinar si el espacio está libre, ocupado o reservado, según umbrales definidos (40 cm para ocupado y 80 cm para libre).
+
+- **Indicadores LED RGB:** Cada plaza cuenta con un LED RGB de ánodo común que cambia de color según el estado del espacio:
+    - Verde para espacio libre.
+    - Rojo para espacio ocupado.
+    - Azul para espacio reservado.
+Esto permite una visualización rápida y clara del estado del estacionamiento.
+
+- **Pantalla OLED SSD1306 (128x64):** Se utilizó para mostrar información consolidada del sistema, incluyendo el conteo de espacios libres, ocupados y reservados, junto con el estado individual de cada plaza (A, B, C).
+
+**Conectividad Wi-Fi y envío a la nube:** El módulo ESP32 se conectó a la red Wokwi-GUEST y envió los datos de ocupación al servicio ThingSpeak, donde se registran las métricas en tiempo real. Esto habilita la futura integración con el módulo de Analytics & Reporting para generar reportes históricos y dashboards remotos.
+
+**Lógica de control integrada:** El sistema detecta la distancia medida, determina el estado del espacio mediante reglas lógicas, actualiza el color de los LEDs, renderiza la información en la pantalla OLED y finalmente envía los datos a la nube.
+
+Con esta implementación, se demostró exitosamente el funcionamiento integral del sistema SmartParking, desde la detección física hasta la visualización remota. El prototipo constituye la base funcional para la comunicación entre el entorno físico (IoT) y el ecosistema de servicios de la aplicación móvil y el panel administrativo.
+
+**Frontend:**
+- **Dasboard / Página Principal:**
+
+<img src="https://i.imgur.com/ukcGDl5.png" width="75%" />
+
+- **Reservar espacio / Confirmación:**
+
+<img src="https://i.imgur.com/H5At3Vk.png" width="75%" />
+
+- **Reserva completada / registrada:**
+
+<img src="https://i.imgur.com/fdNMWZ3.png" width="75%" />
+
+- **Página de la reserva con contador:**
+
+<img src="https://i.imgur.com/JUmyjWx.png" width="75%" />
+
+- **Vista previa al historial de reservas realizadas:**
+
+<img src="https://i.imgur.com/5QuBXrQ.png" width="75%" />
+
+- **Vista del coche estacionado, cuando esta a punto de terminar su hora:**
+
+<img src="https://i.imgur.com/sVCiXwp.png" width="75%" />
+
+#### 6.2.2.7. Services Documentation Evidence for Sprint Review
+
+A continuación, se presenta un listado junto con las evidencias de los distintos endpoints disponibles en la API, los cuales permiten la interacción con las entidades principales del sistema.
+
+**Analytics**
+- GET /reservation/dashboard: Obtiene el dashboard del usuario autenticado. Incluye espacios disponibles, sesiones recientes, contador de ausencias (strikes) y si puede reservar.
+
+**IAM**
+- GET /user-profiles/{userId}: Obtiene el perfil público del usuario (nombre, foto, preferencias).
+- PUT /user-profiles/{userId}: Actualiza el perfil del usuario autenticado (nombre, foto, preferencias).
+- POST /user-profiles/{userId}: Crea un perfil de usuario (uso interno al registrarse).
+- DELETE /user-profiles/{userId}: Elimina lógicamente el perfil del usuario.
+- GET /auth/users/{userId}: (ADMIN) Obtiene datos completos del usuario: email, rol, strikes, estado.
+- PUT /auth/users/{userId}: (ADMIN) Actualiza rol, strikes, estado o datos sensibles del usuario.
+- DELETE /auth/users/{userId}: (ADMIN) Elimina permanentemente un usuario del sistema.
+- GET /auth/users: (ADMIN) Lista todos los usuarios con paginación y filtros (rol, estado).
+- POST /auth/users: (ADMIN) Crea un usuario manualmente (útil para pruebas o soporte).
+- POST /auth/users/register/university-member: Registro de miembro universitario. Valida correo @upc.edu.pe.
+- POST /auth/users/register/administrator: (SUPERADMIN) Registro de administrador.
+- POST /auth/users/logout/{sessionId}: Cierra sesión activa e invalida el token.
+- POST /auth/users/login: Inicia sesión. Devuelve JWT y refresh token.
+
+**Notification**
+- GET /notifications/preferences: Obtiene las preferencias de notificación del usuario (push, email, in-app).
+- PUT /notifications/preferences: Actualiza las preferencias de notificación del usuario.
+- POST /notifications/token: Registra el token FCM del dispositivo para notificaciones push.
+- POST /notifications/broadcast: (ADMIN) Envía notificación masiva a todos o por rol.
+- PATCH /notifications/{notificationId}/read: Marca una notificación como leída.
+- GET /notifications: Lista todas las notificaciones del usuario (paginado, filtro por leído/no leído).
+
+**Reservation**
+- POST /reservation: Crea una nueva reserva. Valida disponibilidad, suspensión, horario mínimo (30 min) y anticipación (15 min).
+- POST /reservation/{reservationId}/expire: (IOT/ADMIN) Expira reserva por no llegada. Registra ausencia, aplica strike y libera espacio.
+- POST /reservation/{reservationId}/confirm: Confirma llegada del usuario (escanea QR o IoT detecta entrada). Cambia estado a confirmed.
+- POST /reservation/{reservationId}/complete: Completa la reserva (salida detectada o manual). Libera espacio.
+- POST /reservation/{reservationId}/cancel: Cancela reserva. Libera espacio. Posible penalización si es tarde.
+- POST /reservation/{reservationId}/activate: (IOT) Activa reserva al detectar vehículo. Cambia estado a active.
+- GET /reservation/history: Obtiene el historial completo de reservas del usuario (paginado).
+- GET /reservation/active: Obtiene la reserva activa (active) del usuario.
+
+**Space IoT**
+- PUT /space-iot/parking-spaces/{spaceId}: (IOT) Actualiza el estado del espacio: available, reserved, occupied, maintenance.
+- GET /space-iot/parking-spaces: Lista todos los espacios con su estado actual.
+- POST /space-iot/parking-spaces: (ADMIN) Registra un nuevo espacio (sensor físico).
+- GET /space-iot/parking-spaces/status/{status}: Filtra espacios por estado (available, occupied, etc.).
+- POST /iot/reservation/activate/{spaceId}: (IOT) Detecta vehículo y activa la reserva asociada al espacio.
+
+**Admin Dashboard**
+- GET /admin/dashboard: (ADMIN) Panel de control con espacios ocupados, reservas del día, alertas, suspensiones y sesiones activas.
+- GET /admin/dashboard/ranking?limit=10: (ADMIN) Ranking histórico de usuarios por reservas completadas.
+- GET /admin/dashboard/export: (ADMIN) Descarga reporte en CSV con estadísticas y ranking.
+
+**Backend deployado en Swagger:**
+
+<img src="https://i.imgur.com/kd5EUDz.png" width="100%" />
+<img src="https://i.imgur.com/PnhMG5K.png" width="35%" />
+
+#### 6.2.2.8. Software Deployment Evidence for Sprint Review
+
+**Aplicación Web (Frontend)**
+
+**Proveedor de Hosting:** Netlify
+
+**Link:** https://smart-parking-iot-3475.netlify.app
+
+**Repositorio:** GitHub
+
+**Integración Continua:** Netlify CI
+
+**Proceso:**
+- El despliegue se automatizó mediante la integración continua proporcionada por Netlify.
+- Cada push a la rama principal dispara un build automático que valida, compila y publica la aplicación. Se configuraron reglas básicas de validación y verificación para asegurar que el código sea estable antes de su despliegue.
+
+<img src="https://i.imgur.com/86RPKSz.png" width="75%" />
+
+#### 6.2.2.9. Team Collaboration Insights during Sprint
+
+En esta entrega, el equipo se enfoco en el desarrollo e implementacion del frontend, junto a su integracion con el backend. Además de la simulación de los elementos IoT en el Wokwi.
+<img src="https://i.imgur.com/o7PlaFw.png" width="75%" />
+<img src="https://i.imgur.com/R6WoKOq.png" width="70%" />
+<img src="https://i.imgur.com/QW8BZbU.png" width="75%" />
+<img src="https://i.imgur.com/dNZSmsK.png" width="75%" />
+
+### 6.2.3. Sprint 3
+
+#### 6.2.3.1. Sprint Planning 3
+
+| **Sprint #** | Sprint 3 |
+|--------------|----------|
+| **Sprint Planning Background** | Luego del Sprint 2, donde se logró la implementación base del Frontend, Backend e integración inicial con IoT, este tercer sprint se orienta al cierre funcional del sistema, fortaleciendo la integración completa entre la web, el backend y el prototipo IoT, además de implementar notificaciones, penalizaciones automáticas y el dashboard administrativo. |
+| **Date** | 2025-11-26 |
+| **Time** | 07:00 PM |
+| **Location** | Reunión virtual vía Discord |
+| **Prepared By** | Luciano Ruiz |
+| **Attendees (to planning meeting)** | Todos los miembros del equipo |
+| **Sprint Goal & User Stories** | Consolidar completamente la solución integrando dispositivos IoT, backend y frontend, implementando los servicios finales pendientes y asegurando estabilidad del sistema. |
+| **Sprint 3 Goal** | Finalizar la integración completa del sistema SmartParking, asegurando la comunicación funcional entre frontend, backend y sensores IoT, además de implementar notificaciones en tiempo real, penalizaciones automáticas y un dashboard administrativo funcional. |
+| **Sprint 3 Velocity** | 110 story points |
+| **Sum of Story Points** | 110 story points |
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+A continuación, se presenta la organización del equipo durante el Sprint 3 considerando los aspectos Frontend, Backend e IoT, de acuerdo a las responsabilidades asumidas por cada integrante, tomando en cuenta que Leonardo estuvo enfocado principalmente en documentación y revisiones finales del código, Fernando y Carlos en frontend, Luis en backend y Luciano como Team Leader e integrador con IoT.
+
+| Team Member (Last Name, First Name) | GitHub Username | Frontend | Backend | IOT |
+|------------------------------------|-----------------|----------|---------|-----|
+| Salgado Luna, Fernando Brian | fersalgado26 | L | C | C |
+| Ruiz Blas, Luciano Stefano | LucianRuiz | C | L | L |
+| Linares Tejada, Leonardo Félix Jesús | LeoShadic345 | C | C | C |
+| Chávez Rojas, Carlos Raúl Guillermo | CarlosChavez19 | C | C | C |
+| Aquije Quiroga, Luis Enrique | LuisAquije123 | C | L | C |
+
+**Leyenda:** L = Leader, C = Collaborator
+
+#### 6.2.3.3. Sprint Backlog 3
+
+El Sprint 3 se enfoca en culminar el desarrollo del sistema, implementando funcionalidades administrativas, automatización de penalizaciones, historial de usuario y configuración del sistema.
+
+| User Story | | Work-Item / Task | | | | | |
+|------------|--|------------------|--|--|--|--|--|
+| **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| US13 | Historial Tiempos Uso | T15.1 | Backend historial | Crear endpoint GET /api/history para listar sesiones de usuario | 5 | Luis Aquije | Done |
+| US13 | Historial Tiempos Uso | T15.2 | UI historial | Diseñar vista de historial con gráficos básicos | 4 | Leonardo Linares | Done |
+| US15 | Advertencias Progresivas | T16.1 | Lógica advertencias | Implementar lógica automática de advertencias por ausencias | 4 | Luciano Ruiz | Done |
+| US15 | Advertencias Progresivas | T16.2 | UI advertencias | Mostrar nivel de advertencia en perfil de usuario | 3 | Carlos Chávez | Done |
+| US16 | Suspensión Automática | T17.1 | Validación ausencias | Contabilizar ausencias automáticamente | 4 | Luis Aquije | Done |
+| US16 | Suspensión Automática | T17.2 | Suspensión backend | Implementar bloqueo automático tras 3 ausencias | 5 | Luciano Ruiz | Done |
+| US17 | Reactivación Automática | T18.1 | Lógica reactivación | Programar reactivación luego del tiempo definido | 3 | Luciano Ruiz | Done |
+| US17 | Reactivación Automática | T18.2 | Confirmación usuario | Notificar reactivación automática | 2 | Carlos Chávez | Done |
+| US20 | Configuración Sistema | T19.1 | Endpoints configuración | Crear API para editar parámetros del sistema | 5 | Luis Aquije | Done |
+| US20 | Configuración Sistema | T19.2 | UI configuración | Interfaz administrativa para configurar reglas | 5 | Fernando Salgado | Done |
+
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+**Repository: smartparking-frontend**
+
+| **Repository**        | **Branch**              | **Commit Id** | **Commit Message**                                      | **Commit Message Body**                                                  | **Committed on (Date)** |
+| --------------------- | ----------------------- | ------------- | ------------------------------------------------------- | ------------------------------------------------------------------------ | ----------------------- |
+| smartparking-frontend | feature-administration  |90e500b89fa3aeb6b0efdbb88b21c663b08d31f1| feat: ParkingAdminDashboardComponent added              | Developed admin dashboard component for parking space management.        | Nov 25, 2025            |
+| smartparking-frontend | feature-administration  |3f230f4876ae290cc9e36a54f2494e927a31a5d9| feat: admin-navbar added                                | Created navigation bar component for admin interface.                    | Nov 25, 2025            |
+| smartparking-frontend | develop                 |5b499c59a7d08671aecb787f73cc94a26568fb11| feat: authentication services and config added          | Implemented authentication service layer and configuration.              | Nov 25, 2025            |
+| smartparking-frontend | develop                 |e430a8f707ba5fb4649d2254fc595397d1d1a39b| feat: login and register forms connected to backend     | Connected authentication forms with backend API endpoints.               | Nov 25, 2025            |
+| smartparking-frontend | develop                 |7e75618ee80c2ca5a412cf1b7bf47f57e84e0d2c| feat: authentication guard added to routes              | Implemented route guards for protected pages and role-based access.      | Nov 26, 2025            |
+| smartparking-frontend | develop                 |c916f79a91dc4faf3e4127045b1da72866b94325| Merge branch 'feature/dashboard' into develop           | Merged dashboard updates with authentication guards.                     | Nov 26, 2025            |
+| smartparking-frontend | develop                 |dfe2017793c5102e8199ae67f36040a55d04e8a8| feat: navbar components unificated                      | Unified navigation bar components across different user roles.           | Nov 26, 2025            |
+| smartparking-frontend | develop                 |228fa21eed2a1ca86b1844efdd3bc4e2879374ef| fix: logout function fixed                              | Fixed logout functionality and session cleanup.                          | Nov 26, 2025            |
+| smartparking-frontend | feature/profile         |45817982839b878e3b9b1053c3d4134cf3ff2b73| Refactor user profile UI and add profile service        | Restructured profile interface and implemented profile service layer.    | Nov 27, 2025            |
+| smartparking-frontend | develop                 |db7a90335048a7a5c7c116f30a481cfee16b2be3| Merge branch 'feature/dashboard' into develop           | Integrated dashboard improvements into main development branch.          | Nov 27, 2025            |
+| smartparking-frontend | feature/profile         |5f3ed8d3182a87d9236ee7b9097b76b4470ec3bd| Merge branch 'develop' into feature/profile             | Merged latest develop changes into profile feature branch.               | Nov 27, 2025            |
+| smartparking-frontend | feature/profile         |990a79d489a725db505ae83b07ec352119a5e168| feat: profile component connected to backend            | Connected profile UI with backend user data services.                    | Nov 27, 2025            |
+| smartparking-frontend | feature/profile         |feb9d050e8686f129693d945682be53f8f5878ff| fix: jwt decoder fixed                                  | Corrected JWT token decoding and user authentication validation.         | Nov 27, 2025            |
+| smartparking-frontend | feature/profile         |0f692be92abfc319683322510083e0557021b225| feat: profile component fully connected to backend      | Fully integrated profile component with backend API endpoints.           | Nov 27, 2025            |
+| smartparking-frontend | feature-administration  |f10b34f935715caf90305b3a8b4ad31ee66ae6c0| feat: admin-dashboard added                             | Created admin dashboard with parking management capabilities.            | Nov 29, 2025            |
+| smartparking-frontend | develop                 |ff862cbb7585b05549892f73b79c82093ab1ebd7| Merge branch 'feature-administration' into develop      | Merged administration feature with role-based access control.            | Nov 29, 2025            |
+| smartparking-frontend | feature/dashboard       |8d2eef1638b5001ea72b39cef16859e88d064167| feat: update dashboard                                  | Enhanced dashboard UI and integrated real-time data updates.             | Nov 29, 2025            |
+| smartparking-frontend | develop                 |0c2baa207d81d0adc1afc0320d973c44f320d165| fix: authentication problems fixed                      | Resolved authentication flow issues and token handling.                  | Nov 29, 2025            |
+| smartparking-frontend | feature/dashboard       |dbab48cdda81c7a557cedfc9415e42c83069004b| Bind newSpacesCount input and handle space addition     | Implemented dynamic parking space addition with input binding.           | Nov 29, 2025            |
+| smartparking-frontend | develop                 |062f96aaec97f570cca78f2ed84e8e21f8a794f3| Merge branch 'feature/dashboard' into develop           | Integrated dashboard feature updates into develop branch.                | Nov 29, 2025            |
+| smartparking-frontend | develop                 |aecf7c24914c56a785569f38bf2af6307ace0510| fix: admin can create parking spaces correctly          | Fixed admin functionality for parking space creation.                    | Nov 29, 2025            |
+| smartparking-frontend | develop                 |440ad3378914b3fb8b2905be3704a457f3d79407| test                                                    | Testing configuration changes for deployment.                            | Nov 29, 2025            |
+| smartparking-frontend | develop                 |da19d3eec267323b3289e090bc20dd8a5b7ae2f6| Update environment.ts                                   | Updated environment configuration for API endpoint integration.          | Nov 29, 2025            |
+
+**Repository: smartparking-backend**
+
+| **Repository**       | **Branch** | **Commit Id** | **Commit Message**                                                       | **Commit Message Body**                                               | **Committed on (Date)** |
+| -------------------- | ---------- | ------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------------- | ----------------------- |
+| smartparking-backend | develop    |734da7f8765e033e87cae66878a32fdf1e452ab5| fix: endpoints typos fixed                                               | Corrected typos in API endpoint paths and method names.               | Nov 25, 2025            |
+| smartparking-backend | develop    |ac724271cf89c62da722b3fffba993c6439a44cc| feat: swagger config added                                               | Added Swagger configuration for API documentation.                    | Nov 25, 2025            |
+| smartparking-backend | develop    |529d934c52a7ae1c87f0d6c13f1e83c647f498c7| feat: cors config added                                                  | Implemented CORS configuration for cross-origin requests.             | Nov 25, 2025            |
+| smartparking-backend | develop    |0388def428007199106173856114fd2624339733| fix: AuthFilter fixed                                                    | Corrected authentication filter logic and token validation.           | Nov 25, 2025            |
+| smartparking-backend | develop    |b2fbc3d5a4fac3c28d72793e8f3e1114010358ef| minor fixes added                                                        | Applied minor bug fixes and code improvements.                        | Nov 27, 2025            |
+| smartparking-backend | develop    |5077fd153992732b6efc9508b73aee7b52f8acbc| Endpoint para obtener las reservas más proximas por codigo de parking space | Added endpoint to fetch upcoming reservations by parking space code. | Nov 28, 2025            |
+| smartparking-backend | develop    |dca6a6c96c7d97c4a375506a3adf30a4d683f81b| Update application.properties                                            | Modified application properties for database and API configuration.   | Nov 28, 2025            |
+| smartparking-backend | develop    |7f1dcd78ec9aee71d3a1db07d2463fac1e06df24| feat: GET all reservation endpoint added                                 | Implemented endpoint to retrieve all reservations with filters.       | Nov 28, 2025            |
+| smartparking-backend | develop    |ab20388be4a005dc9db0ddc1ede82ff82e306e49| Update ParkingSpaceController.java                                       | Enhanced parking space controller with new endpoints.                 | Nov 29, 2025            |
+| smartparking-backend | develop    |189aeea46ad12fb48283137aab82d8a58e6f454a| Merge branch 'develop'                                                   | Merged latest development changes into main branch.                   | Nov 29, 2025            |
+| smartparking-backend | develop    |b6e18ab36636d6334b856e1432f776b899e09914| Update application.properties                                            | Modified application properties for database and API configuration.   | Nov 29, 2025            |
+| smartparking-backend | develop    |5b818889567f1034f426e25983a746dfd141715d| Update CorsConfig.java                                                   | Modified CORS configuration for frontend-backend communication.       | Nov 29, 2025            |
+| smartparking-backend | develop    |beef4473f09fcdc35573ee92b81313d98d315b1c| Update Dockerfile                                                        | Updated Docker container configuration for deployment.                | Nov 29, 2025            |
+| smartparking-backend | develop    |bf526fb8c430931d312f020b5ef8a682eb7365b0| deleted docker files                                                     | Removed unnecessary Docker configuration files.                       | Nov 29, 2025            |
+| smartparking-backend | develop    |f3975ea00c876e12541be0765b9fa1f38891506d| Update CorsConfig.java                                                   | Modified CORS configuration for frontend-backend communication.       | Nov 29, 2025            |
+| smartparking-backend | develop    |6b7af4b4a0a2d9cb0a76ff0a8d64baf7408df5fe| Update SecurityConfig.java                                               | Updated security configuration for CORS and authentication.           | Nov 29, 2025            |
+
+**Repository: smartparking-mobile**
+
+| **Repository**       | **Branch** | **Commit Id** | **Commit Message**                              | **Commit Message Body**                                                    | **Committed on (Date)** |
+| -------------------- | ---------- | ------------- | ----------------------------------------------- | -------------------------------------------------------------------------- | ----------------------- |
+| smartparking-mobile  | main       |d12f8195a45847e46278a82f77a36a230752dab3| Initial project structure                       | Created initial Flutter project structure with folder organization.        | Nov 18, 2025            |
+| smartparking-mobile  | main       |989be686e23e945b40e5d323a0031a10f9c83780| feat: add auth response model                   | Implemented authentication response model for API integration.             | Nov 28, 2025            |
+| smartparking-mobile  | main       |387426f0216d699b51bfb2938e5f06d4d4545524| feat(models): add user data model               | Created user data model for profile management.                            | Nov 28, 2025            |
+| smartparking-mobile  | main       |f481868768f8e9455ad4451bc0ca8a94c0b7569a| feat(models): add dashboard data model          | Implemented dashboard data model for statistics display.                   | Nov 28, 2025            |
+| smartparking-mobile  | main       |a35d8051852091c237f4c8cdf15dd9e198ee6d33| feat(models): add parking space model           | Created parking space model for availability management.                   | Nov 28, 2025            |
+| smartparking-mobile  | main       |705b2a114b8c6a03667d7ce948a648c0c6c0fb02| feat(models): add reservation model             | Implemented reservation data model with TypeScript definitions.            | Nov 28, 2025            |
+| smartparking-mobile  | main       |0fd1f1113978cbe1d09450106b93a50158e7ec11| feat(models): add time session model            | Created time session model for reservation periods.                        | Nov 28, 2025            |
+| smartparking-mobile  | main       |77c2baac8a9a73283ed19eb76d991155b580c4e8| feat(services): add API service                 | Developed base API service for HTTP communication.                         | Nov 28, 2025            |
+| smartparking-mobile  | main       |a3cf5fb038fa0cd245f781c56691db0c7f50eaa3| feat(services): add auth service                | Implemented authentication service with backend integration.               | Nov 28, 2025            |
+| smartparking-mobile  | main       |151d073c9bcedbd702501bf3caea987792a46804| feat(services): add mock auth service           | Created mock authentication service for development testing.               | Nov 28, 2025            |
+| smartparking-mobile  | main       |8cc98d59b6999e2cda42b449b49591460214a0be| feat(services): add dashboard service           | Implemented dashboard service with real-time data fetching.                | Nov 28, 2025            |
+| smartparking-mobile  | main       |2f499e8408ea1e460d5c0c0b8723b1e58a2ce021| feat(services): add mock dashboard with tracking| Developed mock dashboard service with usage tracking.                      | Nov 28, 2025            |
+| smartparking-mobile  | main       |51340d63492babc181b33b1148135d4e04312ced| feat(services): add reservation service         | Implemented reservation service with API integration.                      | Nov 28, 2025            |
+| smartparking-mobile  | main       |75da2cdda2f3cf5ab27d5b95be3af48414753055| feat(services): add mock reservation service    | Created mock reservation service for testing purposes.                     | Nov 28, 2025            |
+| smartparking-mobile  | main       |999ca753697aa2036bdf24ecb4607a1fde38826e| feat(ui): add app color theme                   | Implemented app-wide color theme and styling constants.                    | Nov 28, 2025            |
+| smartparking-mobile  | main       |c0491edcad8b1b533bebe3215be2f706654803a0| feat(config): add global constants              | Added global constants configuration for app-wide settings.                | Nov 28, 2025            |
+| smartparking-mobile  | main       |489ee230af56fc703230eb2a31fda63952af3925| feat(auth): add login screen                    | Implemented login screen with authentication integration.                  | Nov 28, 2025            |
+| smartparking-mobile  | main       |c0a96975afc79d80e68994168a0930e583bb5e60| feat(auth): add registration screen             | Developed user registration screen with form validation.                   | Nov 28, 2025            |
+| smartparking-mobile  | main       |07f070c11e08deb983e6499f09c12a8cf7f5fd09| feat(auth): add password recovery screen        | Created password recovery flow with validation.                            | Nov 28, 2025            |
+| smartparking-mobile  | main       |fd2b4a63e132e84e3be59fcb0e908d63e9272272| feat(auth): add password reset screen           | Implemented password reset screen with email verification.                 | Nov 28, 2025            |
+| smartparking-mobile  | main       |af80c22594d0d61e2f6fd7cca10c4d5704ca17db| feat(dashboard): add main dashboard             | Developed main dashboard with parking availability overview.               | Nov 28, 2025            |
+| smartparking-mobile  | main       |c2ef49b167d55a17ca67a6caff44061ed5aff873| feat(profile): add user profile screen          | Created user profile screen with editable information.                     | Nov 28, 2025            |
+| smartparking-mobile  | main       |10fd6ab19b60bd604681e6c643a3b49a0fc0d5d9| feat(history): add reservations history         | Implemented reservations history view with filters.                        | Nov 28, 2025            |
+| smartparking-mobile  | main       |e0142039f232a10da8240c5451a8c40f9816009f| feat(penalty): add absence penalty system       | Developed penalty system for reservation no-shows.                         | Nov 28, 2025            |
+| smartparking-mobile  | main       |23682b4c36355eb59e5cde2080f5f15685837551| feat(ui): add navigation drawer                 | Implemented navigation drawer for app menu.                                | Nov 28, 2025            |
+| smartparking-mobile  | main       |2fb8101c6817930fcc9fa95fc233ced4d7d25fa2| feat(ui): add custom button component           | Created custom button component with multiple styles.                      | Nov 28, 2025            |
+| smartparking-mobile  | main       |8f5ecb4f84c336009dcf8e4da176b75d6ee9138a| feat(ui): add custom text field                 | Implemented reusable custom text field component.                          | Nov 28, 2025            |
+| smartparking-mobile  | main       |6656056dc7f066aeda38c11ae6246d879ccef9c6| feat(reservation): add reservation modal        | Created reservation modal for parking space booking.                       | Nov 28, 2025            |
+| smartparking-mobile  | main       |adeffdee2afdb1035ac74435da492409d48f89cc| feat(ui): add time picker with validation       | Implemented time picker with input validation logic.                       | Nov 28, 2025            |
+| smartparking-mobile  | main       |80b5296102b37b5130f4b6d75c49be4b1d0703b1| feat(ui): add parking space card                | Developed parking space card component for availability display.           | Nov 28, 2025            |
+| smartparking-mobile  | main       |fb685d95b64f9a9fa5abd2b782e7808862a6ccd5| feat(ui): add session card component            | Created session card component for active reservations.                    | Nov 28, 2025            |
+| smartparking-mobile  | main       |1f97f52223cf52fbef31ca1b193097237280a8e1| feat(ui): add timer widget                      | Implemented timer widget for reservation countdown.                        | Nov 28, 2025            |
+| smartparking-mobile  | main       |61a7b5ed5cfdc86522030516d9bebb7e5e155317| feat(test): add testing overlay                 | Added testing overlay component for development.                           | Nov 28, 2025            |
+| smartparking-mobile  | main       |2b37e68e2491ca1a2e2b3f11d4b9bd46d53e4b80| feat(app): add app initialization               | Implemented main app initialization and configuration.                     | Nov 28, 2025            |
+| smartparking-mobile  | main       |36ab1f52227a99ba01a9820c9a58dcbece5e9c49| feat(assets): add Inter font family             | Added Inter font variants (Regular, Bold, SemiBold) to assets.             | Nov 28, 2025            |
+| smartparking-mobile  | main       |4979cee15c7b585cdb612e3300a3f661c2666182| feat(config): add dependencies and assets       | Added project dependencies and asset configurations.                       | Nov 28, 2025            |
+| smartparking-mobile  | main       |b651b2fd3d62c83fa2cbc02668bcb1e5b6edb9e1| chore(ide): update Dart packages config         | Updated Dart packages configuration.                                       | Nov 28, 2025            |
+| smartparking-mobile  | main       |6511c77b7644e072fc2164f6be1ce1c54a8ae7d1| chore(ide): update Flutter plugins config       | Updated Flutter plugins configuration file.                                | Nov 28, 2025            |
+| smartparking-mobile  | main       |ebf8596078e8ff5276338c24a0470a0cf98b2464| chore(ide): update device streaming cache       | Updated IDE configuration for device streaming.                            | Nov 28, 2025            |
+| smartparking-mobile  | main       |79f3277a9aa7a45d1b9921ca9b3beffa37677c63| chore: remove placeholder file                  | Removed unnecessary placeholder files from project structure.              | Nov 28, 2025            |
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+Para esta última entrega, el equipo **SuiteTech Team** centró sus esfuerzos en la implementación, despliegue y validación de todos los componentes del sistema **SmartParking**, incluyendo la Landing Page, la Aplicación Web, el Sistema Backend, la Base de Datos en la nube y el Sistema Embebido (IoT Devices + Edge Services).
+
+A continuación, se presenta la evidencia de ejecución correspondiente a cada módulo del sistema:
+
+**Landing Page**
+
+La Landing Page se encuentra desplegada y accesible públicamente, proporcionando información general del proyecto, sus beneficios, arquitectura y enlaces a las aplicaciones.
+
+**Link:** https://iot-si0572-3475-grupo3.github.io/landing-page/
+
+**Evidencia:**
+
+<img src="https://i.imgur.com/0Niv3Hu.png" width="75%" />
+
+**Aplicación Web (Frontend)**
+
+El Frontend Web se encuentra desplegado en la nube, permitiendo a los usuarios autenticarse, realizar reservas, recibir notificaciones y visualizar el estado del sistema en tiempo real.
+
+**Link:** https://smart-parking-iot-3475.netlify.app/
+
+**Evidencia:**
+
+<img src="https://i.imgur.com/XKvYaqn.png" width="75%" />
+
+**Aplicación Movil**
+Para la aplicación móvil se validó el funcionamiento de las vistas principales:
+
+<img src="https://i.imgur.com/Et4dv0a.png" width="75%" />
+<img src="https://i.imgur.com/DOVKTbp.png" width="75%" />
+
+Se verificó:
+- Registro correcto.
+- Inicio de sesión funcional.
+- Recepción de notificaciones.
+- Visualización de reservas activas.
+- Control de tiempo en ejecución.
+- Integración con backend.
+
+**Sistema Embebido (IoT Devices + Edge Services)**
+
+Para el prototipo IoT se utilizó la simulación de dispositivos mediante la plataforma Wokwi, donde se reprodujo el comportamiento real de los sensores de llegada y salida de vehículos, además del control de LEDs indicadores.
+
+**Simulación IoT en Wokwi:** https://wokwi.com/projects/447022276595124225
+
+Durante la ejecución se validó:
+
+- Simulación de ingreso de vehículo.
+- Simulación de salida.
+- Activación de LEDs según espacio asignado.
+- Envío de eventos al backend.
+- Recepción de comandos desde el servidor.
+- Sincronización en tiempo real con el frontend.
+
+**Evidencia:**
+
+<img src="https://i.imgur.com/9sCK7qF.png" width="75%" />
+<img src="https://i.imgur.com/cAn6HPp.png" wisth="75%" />
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 3, se llevó a cabo el refinamiento, documentación y validación final de los servicios del **Backend** y de la **Base de Datos**, con el objetivo de garantizar una correcta integración entre la aplicación web, los dispositivos IoT (ESP32) y los servicios de notificación, así como la persistencia adecuada de la información.
+
+Los dispositivos fueron simulados mediante Wokwi y posteriormente integrados lógicamente con el Backend desplegado en la nube, validando la correcta comunicación de extremo a extremo desde los sensores hasta los servicios REST.
+
+Se ejecutaron pruebas funcionales que permitieron verificar:
+
+- Comunicación bidireccional entre IoT y backend.
+- Registro de llegada y salida de vehículos.
+- Gestión automática de reservas.
+- Aplicación de penalizaciones.
+- Envío de notificaciones.
+- Administración de usuarios.
+- Persistencia y consulta de datos en la base de datos.
+
+**Web Service (Backend)**
+
+El Backend del sistema SmartParking fue desplegado en entorno productivo en la plataforma **Railway**, exponiendo una API REST documentada mediante Swagger UI.
+
+**Link:** https://smartparking-backend-production-5f3c.up.railway.app/swagger-ui.html
+
+**Evidencia en imagen:**
+
+<img src="https://i.imgur.com/sDSn4lK.png" width="75%" />
+<img src="https://i.imgur.com/LdUUzsF.png" width="75%" />
+<img src="https://i.imgur.com/vc7ZD0k.png" width="75%" />
+
+**Listado de Endpoints del Backend:**
+
+**User Profile**
+- GET /api/v1/user-profiles/{userId}: Obtiene el perfil del usuario (nombre, correo, imagen, preferencias).
+- PUT /api/v1/user-profiles/{userId}: Actualiza la información del perfil del usuario autenticado.
+- POST /api/v1/user-profiles/{userId}: Crea datos adicionales del perfil al momento del registro.
+- DELETE /api/v1/user-profiles/{userId}: Elimina el perfil del usuario de forma lógica.
+
+**Space IoT**
+- PUT /api/v1/space-iot/parking-spaces/{spaceId}: (IOT) Actualiza el estado del espacio: `available`, `reserved`, `occupied`, `maintenance`.
+- GET /api/v1/space-iot/parking-spaces: Lista todos los espacios con su estado actual.
+- POST /api/v1/space-iot/parking-spaces: (ADMIN) Registra un nuevo espacio de estacionamiento (sensor físico).
+- GET /api/v1/space-iot/parking-spaces/status/{status}: Filtra espacios por estado (`available`, `occupied`, etc.).
+- POST /api/v1/reservation/activate/{spaceId}: (IOT) Detecta vehículo y activa la reserva asociada al espacio.
+
+**Notification**
+- GET /api/v1/notifications/preferences: Obtiene preferencias del usuario (push, email, in-app).
+- PUT /api/v1/notifications/preferences: Actualiza preferencias de notificación.
+- POST /api/v1/notifications/token: Registra o actualiza el token FCM del dispositivo.
+- POST /api/v1/notifications/broadcast: (ADMIN) Envía una notificación masiva por rol.
+- PATCH /api/v1/notifications/{notificationId}/read: Marca una notificación como leída.
+- GET /api/v1/notifications: Lista todas las notificaciones del usuario.
+
+**User Management (IAM)**
+- GET /api/v1/auth/users/{userId}: (ADMIN) Obtiene datos completos del usuario.
+- PUT /api/v1/auth/users/{userId}: (ADMIN) Actualiza rol, estado y strikes.
+- DELETE /api/v1/auth/users/{userId}: (ADMIN) Elimina completamente un usuario.
+- GET /api/v1/auth/users: (ADMIN) Lista todos los usuarios.
+- POST /api/v1/auth/users: (ADMIN) Crea un usuario manualmente.
+- POST /api/v1/auth/users/register/university-member: Registro de miembro UPC (`@upc.edu.pe`).
+- POST /api/v1/auth/users/register/administrator: (SUPERADMIN) Crea administrador.
+- POST /api/v1/auth/users/logout/{sessionId}: Cierra sesión e invalida el token.
+- POST /api/v1/auth/users/login: Inicia sesión y retorna JWT.
+
+**User Sessions**
+- POST /api/v1/user-sessions/{userId}: Crea una sesión activa.
+- GET /api/v1/user-sessions/token/{tokenHash}: Retorna información de sesión.
+- GET /api/v1/user-sessions/active/{userId}: Verifica si el usuario tiene sesión activa.
+- DELETE /api/v1/user-sessions/{sessionId}: Cierra la sesión.
+
+**Reservations**
+- POST /api/v1/reservation: Crea una nueva reserva.
+- POST /api/v1/reservation/{reservationId}/activate: Activa reserva para ingreso.
+- POST /api/v1/reservation/{reservationId}/confirm: Confirma llegada del usuario.
+- POST /api/v1/reservation/{reservationId}/complete: Finaliza sesión.
+- POST /api/v1/reservation/{reservationId}/cancel: Cancela reserva.
+- POST /api/v1/reservation/{reservationId}/expire: Marca reserva como expirada.
+- GET /api/v1/reservation/parking-spaces-reservations/{code}: Retorna reservas asociadas a un espacio.
+- GET /api/v1/reservation/history: Historial del usuario.
+- GET /api/v1/reservation/all-history: (ADMIN) Historial global.
+- GET /api/v1/reservation/active: Obtiene reserva activa.
+
+**IoT Activation**
+- POST /api/v1/reservation/activate/{spaceId}: (IOT) Activa reserva vinculada al espacio cuando se detecta presencia física.
+
+**Admin Dashboard**
+- GET /api/v1/reservation/dashboard: (ADMIN) Métricas del sistema: ocupación, sesiones, ausencias y uso.
+
+**Base de Datos**
+
+La base de datos del sistema SmartParking fue desplegada utilizando la plataforma **Neon**, basada en PostgreSQL Serverless.
+
+**Proveedor:** https://neon.com/
+
+**Evidencia en imagen:**
+
+<img src="https://i.imgur.com/Acx9831.png" width="75%" />
+
+**Funciones principales de la Base de Datos:**
+
+Durante el Sprint 3 se validó el correcto funcionamiento de la base de datos para:
+
+- Almacenar información de usuarios.
+- Registrar reservas y sesiones.
+- Gestionar penalizaciones.
+- Guardar notificaciones.
+- Persistir configuraciones.
+- Almacenar métricas administrativas.
+- Controlar estados de espacios.
+- Almacenar tokens y sesiones.
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+A continuación, se presenta la evidencia de despliegue correspondiente a los productos desarrollados durante el último sprint del proyecto. Este Sprint 3 marcó la fase final de desarrollo, abarcando múltiples componentes del sistema, incluyendo Backend, Base de Datos, Aplicación Web, Aplicación Móvil, Sistema IoT y Landing Page.
+
+**Landing Page**
+
+**Proveedor de Hosting:** GitHub Pages  
+
+**Link:**
+https://iot-si0572-3475-grupo3.github.io/landing-page/  
+
+**Repositorio:** GitHub  
+
+**Integración Continua:** GitHub Actions  
+
+**Proceso:**
+- El proyecto fue configurado en un repositorio público en GitHub.
+- Se implementaron workflows automáticos con GitHub Actions.
+- Cada push a la rama principal ejecuta un despliegue automático en GitHub Pages.
+- El sitio web refleja inmediatamente los cambios realizados en el repositorio.
+
+<img src="https://i.imgur.com/NRdwibc.png" width="75%" />
+
+**Aplicación Web (Frontend)**
+
+**Proveedor de Hosting:** Netlify  
+
+**Link:** https://smart-parking-iot-3475.netlify.app  
+
+**Repositorio:** GitHub  
+
+**Integración Continua:** Netlify CI  
+
+**Proceso:**
+- El despliegue se automatizó mediante la integración continua proporcionada por Netlify.
+- Cada push a la rama principal dispara un proceso de build automático que valida, compila y publica la aplicación.
+- Se configuraron reglas de validación para asegurar estabilidad antes del despliegue.
+- El frontend se mantiene sincronizado con el backend productivo.
+
+<img src="https://i.imgur.com/FGFbe0J.png" width="75%" />
+<img src="https://i.imgur.com/FGgmLeL.png" width="75%" />
+
+**Web Services (Backend)**
+
+**Proveedor de Hosting:** Railway  
+
+**Link del proveedor:** https://railway.com  
+
+**Repositorio:** GitHub  
+
+**Documentación Swagger:**  
+https://smartparking-backend-production-5f3c.up.railway.app/swagger-ui.html  
+
+**Integración Continua:** Railway CI/CD  
+
+**Proceso:**
+- El backend fue desplegado automáticamente desde GitHub usando Railway.
+- Cada commit genera una nueva compilación y publicación.
+- Se administraron variables de entorno directamente en la plataforma.
+- El servicio se expone mediante HTTPS, permitiendo acceso seguro.
+- Se validó el estado del backend luego de cada despliegue.
+
+<img src="https://i.imgur.com/vS9F3wO.png" width="75%" />
+<img src="https://i.imgur.com/IwS6md4.png" width="75%" />
+<img src="https://i.imgur.com/QEFwydL.png" width="75%" />
+<img src="https://i.imgur.com/pfptSpR.png" width="75%" />
+
+**Base de Datos**
+
+**Proveedor:** Neon (PostgreSQL Serverless)
+
+**Link del proveedor:** https://neon.com/ 
+
+**Integración Continua:** Administración por plataforma  
+
+**Proceso:**
+- Se creó un clúster serverless PostgreSQL.
+- El backend se conecta mediante una cadena segura.
+- Neon gestiona backups y escalado automático.
+- Se configuraron tablas relacionales según el modelo lógico.
+- El acceso está restringido por políticas de seguridad.
+
+<img src="https://i.imgur.com/Acx9831.png" width="75%" />
+
+**Aplicación Móvil**
+
+**Proveedor de Hosting:** GitHub Releases  
+
+**Repositorio:** GitHub
+
+**Proceso:**
+- Se realizaron pruebas en dispositivos físicos.
+- La distribución fue interna para validación.
+
+<img src="https://i.imgur.com/Et4dv0a.png" width="75%" />
+
+**Sistema Embebido (IoT + Simulación)**
+
+**Simulación:** Wokwi  
+
+**Link:** https://wokwi.com/projects/447022276595124225
+
+**Repositorio:** GitHub  
+
+**Integración Continua:** Manual  
+
+**Proceso:**
+- Se desarrolló y configuró la simulación en Wokwi.
+- Los eventos de llegada y salida se ejecutan sobre ESP32 virtual.
+- Se valida la comunicación con el backend.
+- La información se refleja en tiempo real en el frontend.
+- Se simulan luces LED según el estado del espacio.
+
+<img src="https://i.imgur.com/9sCK7qF.png" width="75%" />
+<img src="https://i.imgur.com/cAn6HPp.png" wisth="75%" />
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+En esta última entrega, el equipo se enfoco en el desarrollo y últimos toques al landing page, frontend, app móvil y backend.
+
+**Landing Page:**
+
+<img src="https://i.imgur.com/KI8QmcM.png" width="75%" />
+
+**Frontend:**
+
+<img src="https://i.imgur.com/YU7Ely9.png" width="75%" />
+
+**App Móvil:**
+
+<img src="https://i.imgur.com/1PlIj9b.png" width="75%" />
+
+**Backend:**
+
+<img src="https://i.imgur.com/aCzSkxP.png" width="75%" />
+
+## 6.3. Validation Interviews.
+### 6.3.1. Diseño de Entrevistas.
+En el diseño de entrevistas, se incluyen las preguntas generales que se usarán para ambos segmentos objetivos, y preguntas específicas hacía cada segmento.
+
+**Preguntas de Validación – Segmento 1: Estudiante y Docentes Universitarios**
+
+**Landing Page**
+- ¿La información presentada en la landing page fue clara para comprender el valor que ofrece SmartParking dentro del campus?
+- ¿El diseño del sitio te transmitió confianza y profesionalismo como para registrar tu cuenta y empezar a usar el sistema?
+- ¿Faltó alguna información clave que te hubiera gustado ver antes de decidir si SmartParking era útil para ti?
+
+**Aplicación Web**
+- ¿La interfaz web te permitió visualizar con claridad tus reservas activas, historial y penalizaciones desde el dashboard?
+- ¿Pudiste crear, modificar o cancelar reservas de manera sencilla desde la plataforma?
+- ¿La sección de métricas y reportes te brindó información útil sobre tus tiempos de uso, frecuencia o comportamiento dentro del estacionamiento?
+- ¿Encontraste fácilmente las opciones para gestionar tus preferencias, revisar notificaciones y acceder a tu información personal?
+- ¿Hubo alguna funcionalidad que esperabas encontrar en la aplicación web y no estuvo disponible o no fue fácil de ubicar?
+
+**Aplicación Móvil**
+- ¿Te resultó cómoda y práctica la experiencia de usar la app móvil para reservar espacios o monitorear tu sesión en tiempo real?
+- ¿Pudiste revisar sin dificultades el estado de los estacionamientos (libre/ocupado) antes de llegar al campus?
+- ¿Qué tan útiles te parecieron las notificaciones automáticas sobre llegada, salida, penalizaciones o recordatorios de tiempo?
+- ¿Te sentiste en control al administrar tus reservas desde el celular sin necesidad de entrar a la versión web?
+
+**Preguntas de Validación – Segmento 2: Personal Administrativo / Seguridad**
+
+**Landing Page**
+- ¿La landing page te permitió comprender cómo SmartParking facilita la supervisión y control del estacionamiento en tiempo real?
+- ¿El contenido del sitio reflejó bien los beneficios operativos, como reducción de congestión y automatización de tareas de control?
+- ¿Hubieras preferido ver información adicional, casos reales o demostraciones más claras de cómo funcionan los sensores IoT y su integración con el sistema?
+
+**Aplicación Web**
+- ¿El dashboard administrativo te permitió visualizar rápidamente el estado de todos los espacios de estacionamiento?
+- ¿Pudiste gestionar usuarios, aplicar sanciones o revisar reportes con claridad y sin dificultades?
+- ¿La información en tiempo real proveniente de los dispositivos IoT (llegadas, salidas, ocupación) fue precisa y útil para tus tareas diarias?
+- ¿Te resultó fácil acceder a la sección de reportes y métricas para entender el uso general del estacionamiento a lo largo del día o la semana?
+- ¿Hay alguna funcionalidad que consideres importante para la supervisión o control operativo que no estaba disponible o era difícil de ubicar?
+
+**Aplicación Móvil**
+- ¿Te fue sencillo usar la app móvil para monitorear la ocupación del estacionamiento mientras realizabas tus labores en el campus?
+- ¿Pudiste identificar sin dificultad alertas o eventos importantes, como ausencias, penalizaciones o detección IoT de llegada/salida de vehículos?
+- ¿Las notificaciones en tiempo real contribuyeron a mejorar tu capacidad de respuesta ante incidencias o comportamientos inusuales?
+- ¿La experiencia general fue fluida o hubo partes que dificultaron o ralentizaron tu trabajo operativo desde el celular?
+
+### 6.3.2. Registro de Entrevistas.
+
+A continuación, se registraron todas las entrevistas realizadas para nuestra solución, categorizadas según su segmento objetivo, y con un resumen que destaca las características y críticas realizadas sobre nuestro proyecto.
+
+URL de video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202211168_upc_edu_pe/IQB-7cjrzzNxToPD4PUfldPKAeTq1LLhEm0tAiHHojCADbQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eb6fZ2
+
+**Entrevista 01 (Conductores Universitarios)**
+
+Nombres: Milagros
+Apellidos: Tongo
+Edad: 22
+Sexo: Femenino
+Carrera: Ingeniería Industrial
+Universidad: UPC – Campus San Isidro
+Lugar de residencia: San Borja
+Duración de la entrevista: 00:00 – 07:36
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/TYHtUmI.png" width="100%" />
+</div><br>
+
+En resumen, Milagros, una estudiante de Ingeniería Industrial de la UPC San Isidro y residente en San Borja, evaluó SmartParking y comentó que la landing page es clara, moderna y confiable, aunque le gustaría ver información sobre costos y la integración con el carné universitario. En la aplicación web destacó la facilidad del proceso de reserva, la utilidad del contador de 30 minutos, la tranquilidad de no tener límite de tiempo al estacionar y el valor del historial, sugiriendo añadir estadísticas. Consideró justo el sistema de penalizaciones. Para la experiencia móvil, señaló que preferiría usar la app desde el celular y que las notificaciones push, especialmente las de tiempo restante, serían esenciales. También recomendó integrar un mapa del campus para ubicar los espacios.
+
+**Entrevista 02 (Conductores Universitarios)**
+
+Nombres: Josef
+
+Apellidos: Martínez
+
+Edad: 24
+
+Sexo: Masculino
+
+Carrera: Ingeniería de Sistemas
+
+Universidad: UPC – Campus San Miguel
+
+Lugar de residencia: San Miguel
+
+Duración de la entrevista: 07:36 – 12:31
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/tSpNkzS.png" width="100%" />
+</div><br>
+
+En resumen, Josef, estudiante de Ingeniería de Sistemas de la UPC San Miguel y residente en San Miguel, evaluó SmartParking y comentó que la landing page es clara, profesional y transmite confianza, aunque le gustaría ver más testimonios, información sobre costos y ejemplos del proceso de reserva. En la aplicación web destacó la claridad del dashboard para visualizar reservas, historial y penalizaciones, la facilidad para crear y modificar reservas, y la utilidad de las métricas y reportes para conocer sus patrones de uso. Sugirió mejorar los detalles de las penalizaciones, facilitar la ubicación de la opción de cancelación, e implementar un mapa en tiempo real de espacios disponibles y recordatorios automáticos antes de que expire la reserva. En general, consideró que la plataforma es muy útil y puede mejorar significativamente la experiencia de estacionamiento en el campus.
+
+**Entrevista 03 (Conductores Universitarios)**
+
+Nombres: Rosmel
+
+Apellidos: Gomez Benancio
+
+Edad: 21 Sexo: Masculino
+
+Ocupación: Estudiante
+
+Lugar donde vive: Lima
+
+Duración de la entrevista: 12:31 – 21:11
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/deer3mx.png" width="100%" />
+</div><br>
+
+En este análisis se valida la interacción del usuario universitario con la landing page y la aplicación web SmartParking. El entrevistado apreció el diseño  de la landing page compacto e informativo. El entrevistado consideró también que  la información proporcionada en la landing page transmitía el profesionalismo y el concepto de la solución que SmartParking proporcionaba haciendo uso de automatizaciones con sensores IoT para las reservas de espacios de estacionamiento. En el apartado de la aplicación web el entrevistado dejo en evidencia su contento con la aplicación, desde el registro y el logueo del usuario siendo lo más importante la visualización de la creación de reservas. También otras funciones importantes como la gestión del perfil del usuario y la cancelación de reservas.
+
+**Entrevista 01 (Administradores)**
+
+Nombres: Maricarmen  
+
+Apellidos: Tejada  
+
+Edad: 60  
+
+Sexo: Femenino  
+
+Ocupación: Administradora de Servicios Generales – Gestión de Estacionamientos  
+
+Lugar donde vive: San Miguel, Lima  
+
+Duración de la entrevista: 21:11 – 27:49
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/x3iN0FY.png" width="100%" />
+</div><br>
+
+En resumen, la administradora consideró que la información de la landing page fue clara para comprender el propósito y valor de SmartParking, y que el diseño transmite confianza y profesionalismo. Sin embargo, mencionó que sería útil incluir ejemplos visuales del panel administrativo o reportes para reforzar la transparencia del sistema. Respecto a la aplicación web, destacó que el dashboard ofrece una visión en tiempo real muy efectiva de la ocupación de los estacionamientos y que las funciones de gestión de usuarios, sanciones y reportes están bien organizadas y resultan sencillas de usar. También valoró la precisión de los sensores IoT y la automatización en la detección de llegada y salida. Como mejora, sugirió agregar alertas configurables para anticipar escenarios de alta ocupación.
+En cuanto a la aplicación móvil, resaltó que la experiencia es práctica y útil para supervisar mientras se desplaza por el campus, y que las notificaciones automáticas aportan agilidad en la toma de decisiones. No reportó dificultades de uso, aunque recomendó mejorar la visibilidad de los indicadores en exteriores. En general, la entrevistada considera que SmartParking reduce la carga operativa, mejora la rotación de espacios y ofrece información confiable para tomar decisiones más rápidas y efectivas.
+
+**Entrevista 02 (Administradores)**
+
+Nombres: Daniel Alonso	
+
+Apellidos: Zapata Trelles
+
+Edad: 35
+
+Sexo: Masculino
+
+Ocupación: Administrador de estacionamiento
+
+Duración de la entrevista: 27:49 – 38:19
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/oQCXzAq.png" width="100%" />
+</div><br>
+
+Este análisis documenta la validación de SmartParking por parte de un usuario operativo del campus, quien evaluó la landing page, aplicación web y app móvil. El entrevistado consideró que la landing page comunicó efectivamente el concepto del sistema IoT y sus beneficios operativos, aunque solicitó más casos de uso reales y testimonios para reforzar la propuesta de valor. La aplicación web recibió evaluación muy positiva: el dashboard administrativo permitió visualizar el estado de espacios de forma clara mediante tarjetas informativas, gestionar usuarios eficientemente, y acceder a información en tiempo real de los sensores, aunque se identificó como área de mejora la falta de un historial de comportamiento visible directamente en la tabla de usuarios. La app móvil demostró ser práctica para monitoreo en campo durante rondas de seguridad, con alertas claras y notificaciones en tiempo real que mejoraron significativamente la capacidad de respuesta ante incidencias; sin embargo, se reportaron problemas ocasionales de sincronización en zonas con señal débil, sugiriendo la necesidad de implementar un modo offline. En general, el usuario validó SmartParking como una herramienta completa que centraliza información crítica y facilitaría sustancialmente las tareas diarias de supervisión y control del estacionamiento universitario.
+
+**Entrevista 03 (Administradores)**
+
+Nombres: Alexander
+
+Apellidos: Peralta
+
+Edad: 25 Sexo: Masculino
+
+Ocupación: Administrador de estacionamiento
+
+Lugar donde vive: Lima
+
+Duración de la entrevista: 38:19 – 44:46
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/rHZGVNf.png" width="100%" />
+</div><br>
+
+La entrevista con el administrador de estacionamiento inicio con la presentación de la landing page, que el entrevistado aprecio su diseño breve pero preciso sobre de que trataba la solución que SmartParking ofrecia ya sea con el uso de IoT para administrar los espacios de estacionamiento. Pasando al apartado web, la aplicación fue del agrado tanto visual como interactivo por el usuario destacando lo intuitivo de su uso y la presencia de funcionalidades útiles para los administradores tanto la gestión de los usuarios como la gestión de espacios de estacionamiento.
+
+### 6.3.3. Evaluaciones según heurísticas.
+
+## 6.4. Video About-the-Product.
 
 # Conclusiones
 
-- **Integración tecnológica completa:**
-SmartParking UPC logró combinar componentes IoT, web y móvil dentro de una arquitectura modular y escalable basada en microservicios, garantizando interoperabilidad entre hardware (ESP32) y software (API REST, Angular, Flutter).
+- **Integración tecnológica completa del sistema:**  
+SmartParking UPC logró una integración efectiva entre los componentes IoT, web y móvil dentro de una arquitectura modular y escalable basada en microservicios, garantizando la interoperabilidad entre el hardware (ESP32) y el software (API REST, Angular, Flutter), así como una comunicación eficiente mediante servicios en la nube.
 
-- **Automatización y eficiencia operativa:**
-El sistema permitió automatizar procesos críticos como detección de vehículos, reservas, liberación automática de espacios y registro de ausencias, reduciendo la carga manual de los administradores y mejorando la rotación de estacionamientos.
+- **Automatización y eficiencia operativa del proceso de gestión de estacionamientos:**  
+El sistema permitió automatizar procesos críticos como la detección de vehículos, la reserva de espacios, la liberación automática de cupos y el registro de ausencias, reduciendo significativamente la intervención manual y mejorando la eficiencia operativa de los administradores del estacionamiento.
 
-- **Desarrollo ágil y controlado:**
-El uso de GitFlow, Conventional Commits y Semantic Versioning, junto con la metodología ágil por sprints, permitió un desarrollo ordenado, trazable y colaborativo, con pruebas Gherkin que garantizaron la calidad funcional del producto.
+- **Desarrollo ágil, trazable y controlado del producto:**  
+La adopción de GitFlow, Conventional Commits y Semantic Versioning, junto con la metodología ágil basada en sprints, permitió llevar un proceso ordenado, colaborativo y altamente trazable. Asimismo, el uso de escenarios Gherkin y criterios de aceptación garantizó una validación constante de la calidad funcional del sistema.
 
-- **Impacto institucional y experiencia de usuario:**
-SmartParking fortalece la gestión sostenible y moderna del campus UPC, ofreciendo una experiencia UI/UX intuitiva y coherente para conductores y administradores, contribuyendo a la digitalización eficiente de los servicios universitarios.
+- **Impacto institucional y experiencia de usuario mejorada:**  
+SmartParking contribuye directamente a una gestión moderna y sostenible del campus UPC, ofreciendo una experiencia de usuario intuitiva, coherente y eficiente tanto para conductores como para administradores, fortaleciendo el proceso de digitalización de los servicios universitarios.
+
+- **Consolidación del ecosistema IoT–Edge:**  
+Durante este sprint se logró establecer una comunicación estable y efectiva entre los dispositivos IoT (ESP32, sensores ultrasónicos y LEDs RGB) y los servicios en la capa edge, garantizando la transmisión de datos en tiempo real sobre disponibilidad y ocupación de los espacios de estacionamiento.
+
+- **Prototipo operativo end-to-end completamente funcional:**  
+Se finalizó la lógica de detección, visualización y reporte de estado de los estacionamientos, incluyendo medición de distancias, actualización visual mediante LEDs, despliegue de información en pantallas OLED y envío de métricas a la nube, validando un flujo completo y estable desde el dispositivo físico hasta la plataforma web.
+
+- **Validación de la arquitectura definida:**  
+Este sprint permitió verificar que la arquitectura estructurada (IoT → Edge → Backend → Frontend) responde adecuadamente a los requerimientos funcionales del sistema, sentando las bases para futuras escalas del proyecto y la incorporación de nuevas funcionalidades.
+
+- **Mejoras significativas en la gestión administrativa:**  
+La centralización de la información proveniente de los dispositivos en la nube habilita la implementación de futuros dashboards, indicadores de rendimiento y sistemas de alerta, optimizando la toma de decisiones operativas y el control sobre el uso del estacionamiento.
 
 # Bibliografía
 
