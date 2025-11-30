@@ -6863,6 +6863,366 @@ Duración de la entrevista: 38:19 – 44:46
 La entrevista con el administrador de estacionamiento inicio con la presentación de la landing page, que el entrevistado aprecio su diseño breve pero preciso sobre de que trataba la solución que SmartParking ofrecia ya sea con el uso de IoT para administrar los espacios de estacionamiento. Pasando al apartado web, la aplicación fue del agrado tanto visual como interactivo por el usuario destacando lo intuitivo de su uso y la presencia de funcionalidades útiles para los administradores tanto la gestión de los usuarios como la gestión de espacios de estacionamiento.
 
 ### 6.3.3. Evaluaciones según heurísticas.
+## Evaluaciones según heurísticas - SmartParking
+
+### UX Heuristics & Principles Evaluation
+
+**Usability -- Inclusive Design -- Information Architecture**
+
+**CARRERA:** Ingeniería de Software
+
+**CURSO:** Desarrollo de Soluciones IOT
+
+**SECCION:** 3475
+
+**PROFESORES:** Todos
+
+**AUDITOR:** Grupo de Evaluación
+
+**CLIENTE(S):** Conductores Universitarios y Administradores de Estacionamiento
+
+**SITE o APP A EVALUAR:** SmartParking
+
+---
+
+## TAREAS A EVALUAR:
+
+El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
+
+**Landing Page**
+1. Visualización de información del producto
+2. Comprensión de la propuesta de valor
+3. Responsividad y diseño visual
+
+**Web Application**
+1. Registro e inicio de sesión de usuarios
+2. Visualización y gestión del Dashboard
+3. Creación y modificación de reservas
+4. Gestión de usuarios y penalizaciones (administradores)
+5. Visualización de reportes y métricas
+6. Monitoreo de sensores IoT en tiempo real
+
+**Mobile Application**
+1. Monitoreo de espacios en campo
+2. Gestión de notificaciones push
+3. Supervisión en tiempo real
+4. Navegación y usabilidad móvil
+
+---
+
+## ESCALA DE SEVERIDAD:
+
+Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
+
+| **Nivel** | **Descripción** |
+|-----------|-----------------|
+| **1** | Problema superficial: puede ser fácilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| **2** | Problema menor: puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja resolverlo de cara al siguiente release. |
+| **3** | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| **4** | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+---
+
+## TABLA DE RESUMEN - Landing Page
+
+| **#** | **Problema** | **Escala de severidad** | **Heurística/Principio violado** |
+|-------|--------------|-------------------------|----------------------------------|
+| **1** | Falta de información sobre costos y planes de servicio | 3 | Usability: Visibilidad del estado del sistema / Information Architecture: Contenido completo |
+| **2** | Ausencia de casos de uso reales, testimonios y ejemplos visuales del sistema | 2 | Usability: Coincidencia entre el sistema y el mundo real / Inclusive Design: Construcción de confianza |
+
+---
+
+## DESCRIPCIÓN DE PROBLEMAS - Landing Page
+
+### PROBLEMA #1: Falta de información sobre costos y planes de servicio
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Visibilidad del estado del sistema / Information Architecture: Contenido completo
+
+**Problema:**
+
+Múltiples entrevistados (Milagros, Josef) mencionaron que la landing page no incluye información sobre costos, planes de servicio o modelos de suscripción. Esta omisión impide que los usuarios potenciales tomen decisiones informadas sobre la adopción del sistema y genera incertidumbre sobre la viabilidad económica de la solución.
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/29Ja74z.png" width="75%" />
+</div><br>
+
+**Recomendación:**
+
+Incluir una sección dedicada a planes y precios que muestre:
+- Diferentes niveles de servicio (básico, premium, enterprise)
+- Características incluidas en cada plan
+- Opciones de prueba gratuita o demo
+- Información sobre integración con sistemas de pago universitarios
+- Contacto para cotizaciones personalizadas para instituciones
+
+---
+
+### PROBLEMA #2: Ausencia de casos de uso reales, testimonios y ejemplos visuales del sistema
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Coincidencia entre el sistema y el mundo real / Inclusive Design: Construcción de confianza
+
+**Problema:**
+
+Los entrevistados (Josef, Daniel Alonso, Maricarmen) expresaron que la landing page carece de ejemplos visuales concretos del panel administrativo, capturas de pantalla del dashboard, testimonios de usuarios reales o casos de estudio que demuestren el funcionamiento y los beneficios del sistema en contextos universitarios reales. Esta ausencia reduce la credibilidad y dificulta que los usuarios comprendan completamente el valor práctico de la solución.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/lkiD2Ep.png" width="75%" />
+</div><br>
+
+
+**Recomendación:**
+
+Agregar a la landing page:
+- Galería de capturas de pantalla del dashboard administrativo y de usuario
+- Testimonios en video o texto de administradores y conductores universitarios
+- Casos de estudio con métricas concretas (ej: "Universidad X redujo 40% el tiempo de búsqueda de estacionamiento")
+- Demostración interactiva o tour virtual del sistema
+- Sección de "Cómo funciona" con ilustraciones del proceso de reserva paso a paso
+
+---
+
+## TABLA DE RESUMEN - Web Application
+
+| **#** | **Problema** | **Escala de severidad** | **Heurística/Principio violado** |
+|-------|--------------|-------------------------|----------------------------------|
+| **1** | Falta de mapa en tiempo real de espacios disponibles en el campus | 4 | Usability: Reconocimiento antes que recuerdo / Information Architecture: Orientación espacial |
+| **2** | Ausencia de recordatorios automáticos antes de que expire la reserva | 3 | Usability: Prevención de errores / Ayuda a los usuarios a reconocer errores |
+| **3** | Información insuficiente sobre penalizaciones y su historial detallado | 3 | Usability: Visibilidad del estado del sistema / Information Architecture: Claridad informativa |
+| **4** | Falta de alertas configurables para escenarios de alta ocupación (administradores) | 2 | Usability: Control y libertad del usuario / Flexibilidad y eficiencia de uso |
+
+---
+
+## DESCRIPCIÓN DE PROBLEMAS - Web Application
+
+### PROBLEMA #1: Falta de mapa en tiempo real de espacios disponibles en el campus
+
+**Severidad:** 4
+
+**Heurística violada:** Usability: Reconocimiento antes que recuerdo / Information Architecture: Orientación espacial
+
+**Problema:**
+
+Milagros y Josef identificaron que la aplicación web no cuenta con un mapa interactivo del campus que muestre la ubicación exacta de los espacios de estacionamiento disponibles en tiempo real. Los usuarios deben memorizar o buscar manualmente las ubicaciones, lo que dificulta significativamente la experiencia de reserva y puede llevar a confusiones sobre dónde dirigirse después de realizar una reserva. Esta carencia es crítica para la usabilidad del sistema, especialmente para nuevos usuarios.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/qhARSSU.png" width="75%" />
+</div><br>
+
+**Recomendación:**
+
+Implementar un mapa interactivo del campus que incluya:
+- Visualización en tiempo real de espacios disponibles (verde), ocupados (rojo) y reservados (amarillo)
+- Filtros por zona o edificio del campus
+- Indicadores de distancia desde la ubicación actual del usuario
+- Función de selección de espacio directamente desde el mapa
+- Integración con el sistema de navegación para mostrar la ruta al espacio reservado
+- Leyenda clara y actualización automática cada 30 segundos
+
+---
+
+### PROBLEMA #2: Ausencia de recordatorios automáticos antes de que expire la reserva
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Prevención de errores / Ayuda a los usuarios a reconocer errores
+
+**Problema:**
+
+Josef mencionó específicamente que el sistema no envía recordatorios automáticos antes de que expire el tiempo de reserva. Aunque existe un contador de 30 minutos para llegar al espacio, no hay notificaciones proactivas que alerten al usuario cuando se acerque el fin de su tiempo de estacionamiento o cuando esté por vencer el período de gracia inicial. Esto puede resultar en penalizaciones innecesarias por olvido, especialmente cuando los usuarios están ocupados con actividades académicas.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/mv3QMby.png" width="75%" />
+</div><br>
+
+**Recomendación:**
+
+Implementar un sistema de notificaciones automáticas que incluya:
+- Alerta 10 minutos antes de que expire el tiempo para llegar al espacio reservado
+- Notificación 15 minutos antes del fin del tiempo de estacionamiento permitido
+- Recordatorio 5 minutos antes del vencimiento final
+- Opción para que el usuario configure sus preferencias de notificación (frecuencia, anticipación)
+- Integración con correo electrónico y notificaciones push para redundancia
+- Historial de notificaciones enviadas en el perfil del usuario
+
+---
+
+### PROBLEMA #3: Información insuficiente sobre penalizaciones y su historial detallado
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Visibilidad del estado del sistema / Information Architecture: Claridad informativa
+
+**Problema:**
+
+Josef y Daniel Alonso señalaron que aunque el dashboard muestra penalizaciones, los detalles sobre cada sanción no son suficientemente claros. Los usuarios no pueden ver fácilmente qué acción específica causó cada penalización, cuándo ocurrió exactamente, cuánto tiempo durará la sanción, o cómo pueden apelar si consideran que fue injusta. Esta falta de transparencia puede generar frustración y percepción de injusticia en el sistema.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/WIboZ8l.png" width="75%" />
+</div><br>
+
+**Recomendación:**
+
+Mejorar la sección de penalizaciones con:
+- Tabla detallada con columnas: fecha/hora, tipo de infracción, duración de sanción, estado (activa/cumplida)
+- Descripción clara de cada infracción (ej: "No llegó al espacio en 30 min después de reservar")
+- Indicador visual del tiempo restante de cada sanción activa
+- Enlace a las políticas de uso y código de conducta del estacionamiento
+- Botón de "Apelar sanción" con formulario de justificación
+- Historial completo con posibilidad de exportar para registros personales
+- Sección de FAQ sobre el sistema de penalizaciones
+
+---
+
+### PROBLEMA #4: Falta de alertas configurables para escenarios de alta ocupación (administradores)
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Control y libertad del usuario / Flexibilidad y eficiencia de uso
+
+**Problema:**
+
+La administradora Maricarmen sugirió que sería muy útil contar con alertas configurables que le permitan anticipar escenarios de alta ocupación en el estacionamiento. Actualmente, el sistema muestra información en tiempo real, pero no hay herramientas proactivas que alerten a los administradores cuando se alcancen ciertos umbrales de ocupación o patrones que puedan generar problemas operativos (ej: 90% de ocupación en horas pico).
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/8PdJliW.png" width="75%" />
+</div><br>
+
+**Recomendación:**
+
+Desarrollar un sistema de alertas administrativas configurables que incluya:
+- Panel de configuración de umbrales personalizados (ej: alerta al 75%, 85%, 95% de ocupación)
+- Notificaciones por horarios específicos o días de la semana
+- Alertas de patrones anómalos (ej: ocupación inusualmente alta para un día/hora específica)
+- Predicciones basadas en históricos para anticipar demanda
+- Opción de envío de alertas por múltiples canales (email, SMS, app móvil, dashboard)
+- Registro de alertas disparadas para análisis posterior
+- Sugerencias automáticas de acciones correctivas basadas en el escenario
+
+---
+
+## TABLA DE RESUMEN - Mobile Application
+
+| **#** | **Problema** | **Escala de severidad** | **Heurística/Principio violado** |
+|-------|--------------|-------------------------|----------------------------------|
+| **1** | Problemas de sincronización en zonas con señal débil sin modo offline | 4 | Usability: Prevención de errores / Inclusive Design: Accesibilidad en diversos contextos |
+| **2** | Baja visibilidad de indicadores en exteriores con luz solar directa | 3 | Inclusive Design: Accesibilidad visual / Usability: Estética y diseño minimalista |
+| **3** | Falta de integración con el carné universitario digital | 3 | Usability: Consistencia y estándares / Flexibilidad y eficiencia de uso |
+| **4** | Ausencia de mapa integrado para ubicar espacios reservados desde dispositivo móvil | 3 | Information Architecture: Orientación espacial / Usability: Reconocimiento antes que recuerdo |
+
+---
+
+## DESCRIPCIÓN DE PROBLEMAS - Mobile Application
+
+### PROBLEMA #1: Problemas de sincronización en zonas con señal débil sin modo offline
+
+**Severidad:** 4
+
+**Heurística violada:** Usability: Prevención de errores / Inclusive Design: Accesibilidad en diversos contextos
+
+**Problema:**
+
+Daniel Alonso reportó problemas ocasionales de sincronización en zonas del campus con señal débil o nula, lo cual es crítico para su trabajo de supervisión en campo durante rondas de seguridad. La aplicación móvil requiere conexión constante para mostrar información actualizada, pero no cuenta con un modo offline que permita al menos visualizar el último estado conocido de los espacios o registrar incidencias para sincronizar posteriormente. Esto impide que los administradores puedan trabajar efectivamente en áreas con mala cobertura.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/Rlp9Xi5.png" width="25%" />
+</div><br>
+
+**Recomendación:**
+
+Implementar un modo offline robusto que incluya:
+- Caché local del último estado conocido de los espacios de estacionamiento
+- Indicador visual claro de cuándo la app está en modo offline vs online
+- Cola de acciones pendientes de sincronización con marcador temporal
+- Sincronización automática cuando se recupere la conexión
+- Alertas visuales si hay discrepancias entre datos locales y del servidor
+- Opción de descarga manual de datos antes de rondas en zonas conocidas sin señal
+- Capacidad de registrar incidencias offline con marcador de "pendiente de envío"
+
+---
+
+### PROBLEMA #2: Baja visibilidad de indicadores en exteriores con luz solar directa
+
+**Severidad:** 3
+
+**Heurística violada:** Inclusive Design: Accesibilidad visual / Usability: Estética y diseño minimalista
+
+**Problema:**
+
+Maricarmen mencionó que la visibilidad de los indicadores y elementos de la interfaz móvil se reduce significativamente cuando se usa la aplicación en exteriores bajo luz solar directa, situación común durante las rondas de supervisión en el estacionamiento. Los colores, contrastes y tamaños de fuente actuales no están optimizados para condiciones de alta luminosidad, lo que dificulta la lectura de información crítica en tiempo real.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/um5O4ym.png" width="25%" />
+</div><br>
+
+**Recomendación:**
+
+Optimizar la interfaz móvil para uso exterior mediante:
+- Implementación de modo de alto contraste automático según sensor de luz ambiental
+- Uso de paleta de colores con mayor contraste (evitar grises claros y colores pastel)
+- Aumento automático del tamaño de fuente en exteriores
+- Iconos más grandes y con bordes definidos para mejor visibilidad
+- Opción manual de "Modo exterior" con tema de alto contraste
+- Fondo oscuro con texto claro o viceversa según preferencia del usuario
+- Pruebas de legibilidad bajo diferentes condiciones de iluminación
+
+---
+
+### PROBLEMA #3: Falta de integración con el carné universitario digital
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Consistencia y estándares / Flexibilidad y eficiencia de uso
+
+**Problema:**
+
+Milagros expresó su deseo de que el sistema se integre con el carné universitario digital, permitiendo un proceso de autenticación y verificación más fluido. Actualmente, los usuarios deben registrarse y autenticarse por separado en SmartParking, sin aprovechar las credenciales institucionales que ya utilizan para otros servicios del campus. Esta duplicación de esfuerzos reduce la eficiencia y puede crear barreras de adopción entre estudiantes que esperan una experiencia unificada con los sistemas universitarios.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/mOQnqyJ.png" width="25%" />
+</div><br>
+
+**Recomendación:**
+
+Desarrollar integración con el sistema de identificación universitaria que incluya:
+- Single Sign-On (SSO) con credenciales institucionales
+- Sincronización automática de datos básicos del perfil (nombre, carrera, foto)
+- Verificación automática del estatus de estudiante/empleado activo
+- Integración con wallet digital del campus para pagos o suscripciones
+- Opción de mostrar código QR del carné universitario para verificación en campo
+- Autenticación biométrica vinculada al perfil universitario
+- Respeto a las políticas de privacidad y protección de datos institucionales
+
+---
+
+### PROBLEMA #4: Ausencia de mapa integrado para ubicar espacios reservados desde dispositivo móvil
+
+**Severidad:** 3
+
+**Heurística violada:** Information Architecture: Orientación espacial / Usability: Reconocimiento antes que recuerdo
+
+**Problema:**
+
+Similar al problema identificado en la web, pero crítico para móvil dado que Milagros específicamente recomendó integrar un mapa del campus para ubicar espacios desde el celular. Los usuarios móviles están en movimiento y necesitan navegación rápida y visual hacia su espacio reservado. Sin un mapa integrado en la app móvil, los conductores deben depender de aplicaciones externas de mapas o su memoria, reduciendo significativamente la utilidad de las notificaciones de tiempo restante mencionadas por Milagros.
+
+<div style="text-align: center;">
+  <img src="https://i.imgur.com/YMnRMqI.png" width="25%" />
+</div><br>
+
+**Recomendación:**
+
+Implementar mapa interactivo móvil optimizado que incluya:
+- Vista simplificada y táctil del campus con espacios de estacionamiento
+- GPS integrado que muestre la ubicación actual del usuario en el mapa
+- Ruta sugerida desde ubicación actual hasta el espacio reservado
+- Indicador de distancia y tiempo estimado de llegada
+- Notificaciones de proximidad cuando el usuario se acerque a su espacio
+- Posibilidad de activar navegación asistida por voz
+- Modo de vista satélite y vista plano según preferencia
+- Función de compartir ubicación del espacio con otros usuarios
+- Optimización para uso con una mano mientras se conduce (botones grandes, gestos simples)
 
 ## 6.4. Video About-the-Product.
 
