@@ -7053,7 +7053,7 @@ En el diseño de entrevistas, se incluyen las preguntas generales que se usarán
 
 A continuación, se registraron todas las entrevistas realizadas para nuestra solución, categorizadas según su segmento objetivo, y con un resumen que destaca las características y críticas realizadas sobre nuestro proyecto.
 
-URL de video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202211168_upc_edu_pe/IQB-7cjrzzNxToPD4PUfldPKAeTq1LLhEm0tAiHHojCADbQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eb6fZ2
+URL de video: https://shorturl.at/e1V1m
 
 **Entrevista 01 (Conductores Universitarios)**
 
@@ -7607,7 +7607,7 @@ https://sergiotapia.net/arquitectura-ddddomain-driven-design
 
 | **Contenido** |  |
 |-------|--------------|
-| **Video de exposicion TB1**| https://upcedupe-my.sharepoint.com/:v:/g/personal/u201910317_upc_edu_pe/IQB-mNylSlsSTIlbiBGcN4hoAVwVZhW6qWh0UbTth_DoeWU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IN1thM |
-| **Video de exposicion TP** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u201910317_upc_edu_pe/IQA8WxbYbYtYR7Y4d6nkQrEOASW3B-y17sYD0hWGAwh5cqg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UX5Hbc |
-| **Video de exposicion TB2** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u201910317_upc_edu_pe/IQAJlwle7yd8R4AIX1TIc0UeAfpAPPIufjxgb8RdQBLaC9A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=f4OAqb |
-| **Video de exposicion TF** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202211168_upc_edu_pe/IQAn-znf9zUWT5gD76S13pJfAdRm7MT7zJB33EltZDlnM4g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rIuLBV |
+| **Video de exposicion TB1**| https://shorturl.at/Vh60b |
+| **Video de exposicion TP** | https://shorturl.at/denai |
+| **Video de exposicion TB2** | https://shorturl.at/dJWtO |
+| **Video de exposicion TF** | https://shorturl.at/r7huS |
