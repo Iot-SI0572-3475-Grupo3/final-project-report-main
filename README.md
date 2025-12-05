@@ -52,7 +52,7 @@
 
 
 <p align="center">
-    <strong>Noviembre, 2025</strong>
+    <strong>Diciembre, 2025</strong>
 </p>
 
 <div style="page-break-after: always;"></div>
